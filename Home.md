@@ -10,3 +10,6 @@ Denk na over je doelgroep. Wat zijn dit voor mensen, wat vinden ze leuk en wat v
 Beschrijf op je wiki een aantal (ongeveer 5) [Job Stories](https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27) op om ideeën te genereren over de functionaliteit die nodig is op je matching site. Maak uit de gevonden job stories een keuze voor een functionaliteit die jij verder uit gaat werken.
 Werk de gekozen job story op je wiki verder uit door hier een [requirements list](https://cmdmethods.nl/cards/stepping-stones/requirements-list) voor op te stellen.
 Schets ten slotte één of meer lo-fi [wireframes](https://cmdmethods.nl/cards/stepping-stones/design-specification) om een idee te krijgen van het gebruikers interface.
+
+Concept voor de Website:
+Het consept voor de website is om uit te zoeken wat voor museas of kunst mogelijk zijn om te bezoeken. Je zal kunnen sorteren door middel te kijken naar de kunst of dingen die je zal kunnen zien in het museum. Hiermee kan je aangeven of je het museum leuk vind op basis van een sterren systeem. Hiernaast zal je kunst kunnen vinden door te kijken naar wat voor kunst er in de buurt is.
