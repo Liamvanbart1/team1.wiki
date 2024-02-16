@@ -16,11 +16,11 @@ Concept voor de Website:
 
 Het concept voor de website is om uit te zoeken wat voor museas of kunst mogelijk zijn om te bezoeken. Het concept voor de website is om uit te zoeken wat voor musea of kunst mogelijk is om te bezoeken. Je zal kunnen sorteren door middel te kijken naar de kunst of dingen die je zal kunnen zien in het museum. Hiermee kan je aangeven of je het museum leuk vindt op basis van een ranksysteem. Hiernaast zal je kunst kunnen vinden door te kijken naar wat voor kunst er in de buurt is en zal je naar de locatie daarvan begeleiden.
 
-Doelgroep:
+Doelgroep: Onze doelgroep bestaat uit kunstliefhebbers die graag musea en andere plekken met kunst willen waarnemen in hun buurt. Hiernaast zullen we waarschijnlijk wel willen vragen wat voor kunst de gebruiker mooi vind zodat hier op gerekend kan worden door het algoritme.
 
 Job Stories:
 1. Wanneer ik een mooi kunstwerk heb gevonden, wil ik daar meer van kunnen zien, zodat ik dezelfde soort kunst kan bewonderen.
-2. Wanneer ik een geweldig museum heb gevonden, wil ik die op kunnen slaan, zodat ik op een andere dag die terug kan vinden.
+2. Wanneer ik een geweldig kuntwerk heb gevonden, wil ik die op kunnen slaan, zodat ik op een andere dag die terug kan vinden.
 3. Wanneer ik een specifiek kunstwerk wil bekijken, wil ik de locatie ervan kunnen vinden, zodat ik er rechtstreeks naartoe kan gaan en het kan bewonderen.
 4. Wanneer ik kunst wil zien, wil ik de beste opties in mijn buurt kunnen vinden, zodat ik niet te ver hoef te reizen om het te zien.
 5. wanneer ik de beste kunst wil zien, wil ik de hoogste beoordeelde musea kunnen vinden, zodat ik daar heen kan gaan.
