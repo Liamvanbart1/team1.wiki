@@ -28,6 +28,7 @@ Job Stories:
 Requirements list
 - Een filter om dichstbijzijnde kunst te vinden.
 - Een filter om de best beoordeelde kunst te vinden.
+- Een filter waar je kan kiezen wat voor een soort kunst je wilt zien.
 - Een algoritme die bepaald op basis van vorige antwoorden, wat de beste opties voor jouw zullen zijn.
 - Een systeem om jouw favorieten kunstwerken op te kunnen slaan en terug te kunnen vinden.
 - Een map systeem om te zien wat dichtbij is.
