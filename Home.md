@@ -11,6 +11,34 @@ Denk na over je doelgroep. Wat zijn dit voor mensen, wat vinden ze leuk en wat v
 
 Beschrijf op je wiki een aantal (ongeveer 5) [Job Stories](https://jtbd.info/replacing-the-user-story-with-the-job-story-af7cdee10c27) op om ideeën te genereren over de functionaliteit die nodig is op je matching site. Maak uit de gevonden job stories een keuze voor een functionaliteit die jij verder uit gaat werken.
 
+Doelgroep:
+
+Job Stories:
+1. Wanneer ik een mooi kunstwerk heb gevonden, wil ik daar meer van kunnen zien, zodat ik dezelfde soort kunst kan bewonderen.
+2. Wanneer ik een geweldig museum heb gevonden, wil ik die op kunnen slaan, zodat ik op een andere dag die terug kan vinden.
+3. Wanneer ik een specifiek kunstwerk wil bekijken, wil ik de locatie ervan kunnen vinden, zodat ik er rechtstreeks naartoe kan gaan en het kan bewonderen.
+4. Wanneer ik kunst wil zien, wil ik de beste opties in mijn buurt kunnen vinden, zodat ik niet te ver hoef te reizen om het te zien.
+5. wanneer ik de beste kunst wil zien, wil ik de hoogste beoordeelde musea kunnen vinden, zodat ik daar heen kan gaan.
+
+Requirements list
+- Een filter om dichstbijzijnde kunst te vinden.
+- Een filter om de best beoordeelde kunst te vinden.
+- Een algoritme die bepaald op basis van vorige antwoorden, wat de beste opties voor jouw zullen zijn.
+- Een systeem om jouw favorieten kunstwerken op te kunnen slaan en terug te kunnen vinden.
+- Een map systeem om te zien wat dichtbij is.
+- Wat informatie over het kunstwerk/museum waar je naar toe gaat.
+- Een inlog systeem.
+- Een profiel waar je wat informatie over jezelf neer kan zetten.
+- 
+
+Wireframes:
+
+Takenverdeling:
+Sybren: inlog systeem
+Dylan: Sorteer en filter systeem
+Liam: Het koppelen van de opgeslagen data met een profiel
+Sem: De vormgeving
+
 Werk de gekozen job story op je wiki verder uit door hier een [requirements list](https://cmdmethods.nl/cards/stepping-stones/requirements-list) voor op te stellen.
 
 Schets ten slotte één of meer lo-fi [wireframes](https://cmdmethods.nl/cards/stepping-stones/design-specification) om een idee te krijgen van het gebruikers interface.
