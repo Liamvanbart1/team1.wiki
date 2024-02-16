@@ -18,4 +18,5 @@ Schets ten slotte één of meer lo-fi [wireframes](https://cmdmethods.nl/cards/s
 
 
 Concept voor de Website:
+
 Het concept voor de website is om uit te zoeken wat voor museas of kunst mogelijk zijn om te bezoeken. Het concept voor de website is om uit te zoeken wat voor musea of kunst mogelijk is om te bezoeken. Je zal kunnen sorteren door middel te kijken naar de kunst of dingen die je zal kunnen zien in het museum. Hiermee kan je aangeven of je het museum leuk vindt op basis van een sterrensysteem. Hiernaast zal je kunst kunnen vinden door te kijken naar wat voor kunst er in de buurt is en zal je naar de locatie daarvan begeleiden.
