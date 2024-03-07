@@ -45,102 +45,127 @@ De afspraken die we hebben gemaakt over onze javascript, html en css.
 
 
 We hebben een lijst van 20 kunstwerken en bijhorende data voor in de database
-Kunstwerk: "De Nachtwacht"
-Museum: Rijksmuseum, Amsterdam
-Artiest: Rembrandt van Rijn
-Jaartal: 1642
 
-Kunstwerk: "Het Meisje met de Parel"
-Museum: Mauritshuis, Den Haag
-Artiest: Johannes Vermeer
-Jaartal: ca. 1665
+[
+  {
+    "kunstwerk": "De Nachtwacht",
+    "museum": "Rijksmuseum, Amsterdam",
+    "artiest": "Rembrandt van Rijn",
+    "jaartal": "1642"
+  },
+  {
+    "kunstwerk": "Het Meisje met de Parel",
+    "museum": "Mauritshuis, Den Haag",
+    "artiest": "Johannes Vermeer",
+    "jaartal": "ca. 1665"
+  },
+  {
+    "kunstwerk": "Sterrennacht boven de Rhône",
+    "museum": "Van Gogh Museum, Amsterdam",
+    "artiest": "Vincent van Gogh",
+    "jaartal": "1888"
+  },
+  {
+    "kunstwerk": "Zelfportret met bontkraag",
+    "museum": "Rijksmuseum Twenthe, Enschede",
+    "artiest": "Vincent van Gogh",
+    "jaartal": "1889"
+  },
+  {
+    "kunstwerk": "De Staalmeesters",
+    "museum": "Stedelijk Museum, Amsterdam",
+    "artiest": "Rembrandt van Rijn",
+    "jaartal": "1662"
+  },
+  {
+    "kunstwerk": "De Aardappeleters",
+    "museum": "Van Gogh Museum, Amsterdam",
+    "artiest": "Vincent van Gogh",
+    "jaartal": "1885"
+  },
+  {
+    "kunstwerk": "Compositie met rood, geel en blauw",
+    "museum": "Gemeentemuseum Den Haag, Den Haag",
+    "artiest": "Piet Mondriaan",
+    "jaartal": "1927"
+  },
+  {
+    "kunstwerk": "De Kus",
+    "museum": "Stedelijk Museum, Amsterdam",
+    "artiest": "Gustav Klimt",
+    "jaartal": "1907-1908"
+  },
+  {
+    "kunstwerk": "Nieuw Babylon",
+    "museum": "Gemeentemuseum Den Haag, Den Haag",
+    "artiest": "Theo van Doesburg",
+    "jaartal": "1923"
+  },
+  {
+    "kunstwerk": "Broadway Boogie Woogie",
+    "museum": "Gemeentemuseum Den Haag, Den Haag",
+    "artiest": "Piet Mondriaan",
+    "jaartal": "1942-1943"
+  },
+  {
+    "kunstwerk": "Zelfportret met een halsdoek",
+    "museum": "Rijksmuseum, Amsterdam",
+    "artiest": "Vincent van Gogh",
+    "jaartal": "1887"
+  },
+  {
+    "kunstwerk": "Zonnebloemen",
+    "museum": "Van Gogh Museum, Amsterdam",
+    "artiest": "Vincent van Gogh",
+    "jaartal": "1889"
+  },
+  {
+    "kunstwerk": "Amandelbloesem",
+    "museum": "Van Gogh Museum, Amsterdam",
+    "artiest": "Vincent van Gogh",
+    "jaartal": "1890"
+  },
+  {
+    "kunstwerk": "Slaapkamer in Arles",
+    "museum": "Van Gogh Museum, Amsterdam",
+    "artiest": "Vincent van Gogh",
+    "jaartal": "1888"
+  },
+  {
+    "kunstwerk": "De Redding van Neptunus",
+    "museum": "Mauritshuis, Den Haag",
+    "artiest": "Jacob Jordaens",
+    "jaartal": "1667"
+  },
+  {
+    "kunstwerk": "De Melkmeid",
+    "museum": "Rijksmuseum, Amsterdam",
+    "artiest": "Johannes Vermeer",
+    "jaartal": "ca. 1658-1661"
+  },
+  {
+    "kunstwerk": "De anatomische les van Dr. Nicolaes Tulp",
+    "museum": "Mauritshuis, Den Haag",
+    "artiest": "Rembrandt van Rijn",
+    "jaartal": "1632"
+  },
+  {
+    "kunstwerk": "Het Laantje van Middelharnis",
+    "museum": "Museum Boijmans Van Beuningen, Rotterdam",
+    "artiest": "Meindert Hobbema",
+    "jaartal": "ca. 1689"
+  },
+  {
+    "kunstwerk": "Het Laatste Oordeel",
+    "museum": "Museum Boijmans Van Beuningen, Rotterdam",
+    "artiest": "Hieronymus Bosch",
+    "jaartal": "ca. 1482-1516"
+  },
+  {
+    "kunstwerk": "De Brieflezende Vrouw",
+    "museum": "Rijksmuseum, Amsterdam",
+    "artiest": "Johannes Vermeer",
+    "jaartal": "ca. 1663"
+  }
+]
 
-Kunstwerk: "Sterrennacht boven de Rhône"
-Museum: Van Gogh Museum, Amsterdam
-Artiest: Vincent van Gogh
-Jaartal: 1888
-
-Kunstwerk: "Zelfportret met bontkraag"
-Museum: Rijksmuseum Twenthe, Enschede
-Artiest: Vincent van Gogh
-Jaartal: 1889
-
-Kunstwerk: "De Staalmeesters"
-Museum: Stedelijk Museum, Amsterdam
-Artiest: Rembrandt van Rijn
-Jaartal: 1662
-
-Kunstwerk: "De Aardappeleters"
-Museum: Van Gogh Museum, Amsterdam
-Artiest: Vincent van Gogh
-Jaartal: 1885
-
-Kunstwerk: "Compositie met rood, geel en blauw"
-Museum: Gemeentemuseum Den Haag, Den Haag
-Artiest: Piet Mondriaan
-Jaartal: 1927
-
-Kunstwerk: "De Kus"
-Museum: Stedelijk Museum, Amsterdam
-Artiest: Gustav Klimt
-Jaartal: 1907-1908
-
-Kunstwerk: "Nieuw Babylon"
-Museum: Gemeentemuseum Den Haag, Den Haag
-Artiest: Theo van Doesburg
-Jaartal: 1923
-
-Kunstwerk: "Broadway Boogie Woogie"
-Museum: Gemeentemuseum Den Haag, Den Haag
-Artiest: Piet Mondriaan
-Jaartal: 1942-1943
-
-Kunstwerk: "Zelfportret met een halsdoek"
-Museum: Rijksmuseum, Amsterdam
-Artiest: Vincent van Gogh
-Jaartal: 1887
-
-Kunstwerk: "Zonnebloemen"
-Museum: Van Gogh Museum, Amsterdam
-Artiest: Vincent van Gogh
-Jaartal: 1889
-
-Kunstwerk: "Amandelbloesem"
-Museum: Van Gogh Museum, Amsterdam
-Artiest: Vincent van Gogh
-Jaartal: 1890
-
-Kunstwerk: "Slaapkamer in Arles"
-Museum: Van Gogh Museum, Amsterdam
-Artiest: Vincent van Gogh
-Jaartal: 1888
-
-Kunstwerk: "De Redding van Neptunus"
-Museum: Mauritshuis, Den Haag
-Artiest: Jacob Jordaens
-Jaartal: 1667
-
-Kunstwerk: "De Melkmeid"
-Museum: Rijksmuseum, Amsterdam
-Artiest: Johannes Vermeer
-Jaartal: ca. 1658-1661
-
-Kunstwerk: "De anatomische les van Dr. Nicolaes Tulp"
-Museum: Mauritshuis, Den Haag
-Artiest: Rembrandt van Rijn
-Jaartal: 1632
-
-Kunstwerk: "Het Laantje van Middelharnis"
-Museum: Museum Boijmans Van Beuningen, Rotterdam
-Artiest: Meindert Hobbema
-Jaartal: ca. 1689
-
-Kunstwerk: "Het Laatste Oordeel"
-Museum: Museum Boijmans Van Beuningen, Rotterdam
-Artiest: Hieronymus Bosch
-Jaartal: ca. 1482-1516
-
-Kunstwerk: "De Brieflezende Vrouw"
-Museum: Rijksmuseum, Amsterdam
-Artiest: Johannes Vermeer
-Jaartal: ca. 1663
