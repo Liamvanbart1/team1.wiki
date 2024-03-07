@@ -37,6 +37,8 @@ Dylan: Sorteer en filter systeem
 Liam: Het koppelen van de opgeslagen data met een profiel
 Sem: De vormgeving
 
-
+De afspraken die we hebben gemaakt over onze javascript, html en css.
+- We hebben besloten om direct samen te gaan werken in een vast bestand.
+- 
 
 
