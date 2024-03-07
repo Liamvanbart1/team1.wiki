@@ -55,93 +55,92 @@ Museum: Mauritshuis, Den Haag
 Artiest: Johannes Vermeer
 Jaartal: ca. 1665
 
+Kunstwerk: "Sterrennacht boven de Rhône"
+Museum: Van Gogh Museum, Amsterdam
+Artiest: Vincent van Gogh
+Jaartal: 1888
+
+Kunstwerk: "Zelfportret met bontkraag"
+Museum: Rijksmuseum Twenthe, Enschede
+Artiest: Vincent van Gogh
+Jaartal: 1889
+
+Kunstwerk: "De Staalmeesters"
+Museum: Stedelijk Museum, Amsterdam
+Artiest: Rembrandt van Rijn
+Jaartal: 1662
+
 Kunstwerk: "De Aardappeleters"
 Museum: Van Gogh Museum, Amsterdam
 Artiest: Vincent van Gogh
 Jaartal: 1885
 
-Kunstwerk: "De Zonnebloemen"
+Kunstwerk: "Compositie met rood, geel en blauw"
+Museum: Gemeentemuseum Den Haag, Den Haag
+Artiest: Piet Mondriaan
+Jaartal: 1927
+
+Kunstwerk: "De Kus"
+Museum: Stedelijk Museum, Amsterdam
+Artiest: Gustav Klimt
+Jaartal: 1907-1908
+
+Kunstwerk: "Nieuw Babylon"
+Museum: Gemeentemuseum Den Haag, Den Haag
+Artiest: Theo van Doesburg
+Jaartal: 1923
+
+Kunstwerk: "Broadway Boogie Woogie"
+Museum: Gemeentemuseum Den Haag, Den Haag
+Artiest: Piet Mondriaan
+Jaartal: 1942-1943
+
+Kunstwerk: "Zelfportret met een halsdoek"
+Museum: Rijksmuseum, Amsterdam
+Artiest: Vincent van Gogh
+Jaartal: 1887
+
+Kunstwerk: "Zonnebloemen"
+Museum: Van Gogh Museum, Amsterdam
+Artiest: Vincent van Gogh
+Jaartal: 1889
+
+Kunstwerk: "Amandelbloesem"
+Museum: Van Gogh Museum, Amsterdam
+Artiest: Vincent van Gogh
+Jaartal: 1890
+
+Kunstwerk: "Slaapkamer in Arles"
 Museum: Van Gogh Museum, Amsterdam
 Artiest: Vincent van Gogh
 Jaartal: 1888
+
+Kunstwerk: "De Redding van Neptunus"
+Museum: Mauritshuis, Den Haag
+Artiest: Jacob Jordaens
+Jaartal: 1667
 
 Kunstwerk: "De Melkmeid"
 Museum: Rijksmuseum, Amsterdam
 Artiest: Johannes Vermeer
 Jaartal: ca. 1658-1661
 
-Kunstwerk: "De Staalmeesters"
-Museum: Rijksmuseum, Amsterdam
+Kunstwerk: "De anatomische les van Dr. Nicolaes Tulp"
+Museum: Mauritshuis, Den Haag
 Artiest: Rembrandt van Rijn
-Jaartal: 1662
+Jaartal: 1632
 
-Kunstwerk: "Terras bij Nacht"
-Museum: Kröller-Müller Museum, Otterlo
-Artiest: Vincent van Gogh
-Jaartal: 1888
+Kunstwerk: "Het Laantje van Middelharnis"
+Museum: Museum Boijmans Van Beuningen, Rotterdam
+Artiest: Meindert Hobbema
+Jaartal: ca. 1689
 
-Kunstwerk: "Tuin van de Pastorie te Nuenen"
-Museum: Van Gogh Museum, Amsterdam
-Artiest: Vincent van Gogh
-Jaartal: 1885
+Kunstwerk: "Het Laatste Oordeel"
+Museum: Museum Boijmans Van Beuningen, Rotterdam
+Artiest: Hieronymus Bosch
+Jaartal: ca. 1482-1516
 
-Kunstwerk: "De Aardappeleters"
-Museum: Van Gogh Museum, Amsterdam
-Artiest: Vincent van Gogh
-Jaartal: 1885
-
-Kunstwerk: "De Slaapkamer"
-Museum: Van Gogh Museum, Amsterdam
-Artiest: Vincent van Gogh
-Jaartal: 1888
-
-Kunstwerk: "Schutters van Wijk bij Duurstede"
-Museum: Rijksmuseum, Amsterdam
-Artiest: Pieter Breughel de Oude
-Jaartal: 1553
-
-Kunstwerk: "Zelfportret als de apostel Paulus"
-Museum: Rijksmuseum, Amsterdam
-Artiest: Rembrandt van Rijn
-Jaartal: 1661
-
-Kunstwerk: "De Kruisafneming"
-Museum: Museum Catharijneconvent, Utrecht
-Artiest: Rogier van der Weyden
-Jaartal: ca. 1435-1440
-
-Kunstwerk: "Portret van Marten Soolmans"
-Museum: Rijksmuseum, Amsterdam
-Artiest: Rembrandt van Rijn
-Jaartal: 1634
-
-Kunstwerk: "De Vrolijke Drinker"
-Museum: Rijksmuseum, Amsterdam
-Artiest: Frans Hals
-Jaartal: ca. 1628-1630
-
-Kunstwerk: "De Gele Rijders"
-Museum: Rijksmuseum, Amsterdam
-Artiest: Meester van de Heilige Wilgefortis
-Jaartal: ca. 1510
-
-Kunstwerk: "Het Straatje"
+Kunstwerk: "De Brieflezende Vrouw"
 Museum: Rijksmuseum, Amsterdam
 Artiest: Johannes Vermeer
-Jaartal: ca. 1658
-
-Kunstwerk: "De Kermis van Hoboken"
-Museum: Rijksmuseum, Amsterdam
-Artiest: Jan Brueghel de Oude
-Jaartal: ca. 1600
-
-Kunstwerk: "Het Joodse Bruidje"
-Museum: Rijksmuseum, Amsterdam
-Artiest: Rembrandt van Rijn
-Jaartal: ca. 1665-1669
-
-Kunstwerk: "Het Kardeel"
-Museum: Rijksmuseum, Amsterdam
-Artiest: Vincent van Gogh
-Jaartal: 1889
-
+Jaartal: ca. 1663
