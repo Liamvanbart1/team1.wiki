@@ -43,3 +43,105 @@ De afspraken die we hebben gemaakt over onze javascript, html en css.
 - 
 
 
+
+We hebben een lijst van 20 kunstwerken en bijhorende data voor in de database
+Kunstwerk: "De Nachtwacht"
+Museum: Rijksmuseum, Amsterdam
+Artiest: Rembrandt van Rijn
+Jaartal: 1642
+
+Kunstwerk: "Het Meisje met de Parel"
+Museum: Mauritshuis, Den Haag
+Artiest: Johannes Vermeer
+Jaartal: ca. 1665
+
+Kunstwerk: "De Aardappeleters"
+Museum: Van Gogh Museum, Amsterdam
+Artiest: Vincent van Gogh
+Jaartal: 1885
+
+Kunstwerk: "De Zonnebloemen"
+Museum: Van Gogh Museum, Amsterdam
+Artiest: Vincent van Gogh
+Jaartal: 1888
+
+Kunstwerk: "De Melkmeid"
+Museum: Rijksmuseum, Amsterdam
+Artiest: Johannes Vermeer
+Jaartal: ca. 1658-1661
+
+Kunstwerk: "De Staalmeesters"
+Museum: Rijksmuseum, Amsterdam
+Artiest: Rembrandt van Rijn
+Jaartal: 1662
+
+Kunstwerk: "Terras bij Nacht"
+Museum: Kröller-Müller Museum, Otterlo
+Artiest: Vincent van Gogh
+Jaartal: 1888
+
+Kunstwerk: "Tuin van de Pastorie te Nuenen"
+Museum: Van Gogh Museum, Amsterdam
+Artiest: Vincent van Gogh
+Jaartal: 1885
+
+Kunstwerk: "De Aardappeleters"
+Museum: Van Gogh Museum, Amsterdam
+Artiest: Vincent van Gogh
+Jaartal: 1885
+
+Kunstwerk: "De Slaapkamer"
+Museum: Van Gogh Museum, Amsterdam
+Artiest: Vincent van Gogh
+Jaartal: 1888
+
+Kunstwerk: "Schutters van Wijk bij Duurstede"
+Museum: Rijksmuseum, Amsterdam
+Artiest: Pieter Breughel de Oude
+Jaartal: 1553
+
+Kunstwerk: "Zelfportret als de apostel Paulus"
+Museum: Rijksmuseum, Amsterdam
+Artiest: Rembrandt van Rijn
+Jaartal: 1661
+
+Kunstwerk: "De Kruisafneming"
+Museum: Museum Catharijneconvent, Utrecht
+Artiest: Rogier van der Weyden
+Jaartal: ca. 1435-1440
+
+Kunstwerk: "Portret van Marten Soolmans"
+Museum: Rijksmuseum, Amsterdam
+Artiest: Rembrandt van Rijn
+Jaartal: 1634
+
+Kunstwerk: "De Vrolijke Drinker"
+Museum: Rijksmuseum, Amsterdam
+Artiest: Frans Hals
+Jaartal: ca. 1628-1630
+
+Kunstwerk: "De Gele Rijders"
+Museum: Rijksmuseum, Amsterdam
+Artiest: Meester van de Heilige Wilgefortis
+Jaartal: ca. 1510
+
+Kunstwerk: "Het Straatje"
+Museum: Rijksmuseum, Amsterdam
+Artiest: Johannes Vermeer
+Jaartal: ca. 1658
+
+Kunstwerk: "De Kermis van Hoboken"
+Museum: Rijksmuseum, Amsterdam
+Artiest: Jan Brueghel de Oude
+Jaartal: ca. 1600
+
+Kunstwerk: "Het Joodse Bruidje"
+Museum: Rijksmuseum, Amsterdam
+Artiest: Rembrandt van Rijn
+Jaartal: ca. 1665-1669
+
+Kunstwerk: "Het Kardeel"
+Museum: Rijksmuseum, Amsterdam
+Artiest: Vincent van Gogh
+Jaartal: 1889
+
