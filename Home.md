@@ -42,5 +42,10 @@ De afspraken die we hebben gemaakt over onze javascript, html en css.
 - We maken Sybren verantwoordelijk voor het pullen en mergen van code.
 - 
 
+Dit moet in de Wiki
 
-
+Features 
+Style Guide
+Wireframe 
+Per persoon competenties en leerdoelen ( per week invullen per persoon )
+Week 5 (vrijdag 15 maart) Terugwerkend vanaf week 3
