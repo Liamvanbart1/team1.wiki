@@ -3,9 +3,35 @@ Dit is de wikki van Sybren Loos van groep 1 voor project tech, blok 3. In deze w
 Dus nu zonder enkel extra getreusel, de rest van mijn weken:
 
 Week 3,
-deze week zat voornamelijk vol met een hele hoop experimenteren en instaleren van de belangrijke programma's die we later nodig zouden hebben. We starten alles af door eerst node.js te installeren en gelijk daarbij een aantal andere packages er bij te gooien, zoals nodemon, node en express. Dit ging toen nog in onze eigen github repository en niet in die van het team. Het was gelukkig erg simpel om uit te zoeken hoe dit moest aangezien er een goede guide in de github stond. Toen dit klaar was gingen we oefennen met een API die Ivo voor ons had gemaakt. Hier kregen we de eerste keer te maken met iets fetchen en een route aanmaken. Dit zouden later de bouwblokken worden waar we de rest van de site op konden bouwen. Dit konden we voor onszelf visueel maken door middel van postman.
+deze week zat voornamelijk vol met een hele hoop experimenteren en instaleren van de belangrijke programma's die we later nodig zouden hebben. We starten alles af door eerst node.js te installeren en gelijk daarbij een aantal andere packages er bij te gooien, zoals nodemon, node en express. Dit ging toen nog in onze eigen github repository en niet in die van het team. Het was gelukkig erg simpel om uit te zoeken hoe dit moest aangezien er een goede guide in de github stond. Toen dit klaar was gingen we oefennen met een API die Ivo voor ons had gemaakt. Hier kregen we de eerste keer te maken met iets fetchen en een route aanmaken. Dit zouden later de bouwblokken worden waar we de rest van de site op konden bouwen. Dit konden we voor onszelf visueel maken door middel van postman. In deze week heb ik voornamelijk de opdrachten gevolgd die we kregen, zonder veel af te wijken van de standaarden die de leraren lieten zien. 
+
+We hoefde hierbij ook nog niet heel zwaar na te denken over hoe we alles zo geruiksvriendelijk mogelijk konden maken aangezien we nog niet bezig waren met onderdelen waar gebruiker ooit in aanraking mee zouden komen. Wat we wel deden om onze eigen werkwijze zo efficient mogelijk te. Dit deden we door bijvoorbeeld in onze package nodemon server.js gelijk te stellen aan dev. Hiermee konden we makkelijk de server starten en herstarte die bij elke safe die we maakte. en stelde we een manier van werken en structuur vast die we met zijn allen konden volgen. een voorbeeld van de regel die we hadden ingesteld was om alle constanten van de packages bovenaan te zetten zodat we daar een lijst hadden van alle packages die gebruikt werden en de andere constanten zetten we onder de middleware. Ook zouden we voornamelijk constanten gebruiken en weinig/geen lets. Hiermee konden we met zijn alle makkelijk aan het werk gaan en goed mergen zonder dat er te grote problemen zouden ontstaan.
 
 Om deze week samen te vatten. Het was een erg leerzame week waarbij we veel hebben geleerd over onderdelen die terug bleven komen in de rest van de weken.
+
+Competentie A. Oriënteren en begrijpen
+Welke producteisen heb je verwerkt in het prototype? 
+In welke onderwerpen (technisch/visual/interactie) heb je je deze week verdiept?
+Welke oplossingen kun je gebruiken in de product?
+Welke is het meest geschikt en waarom?
+Competentie B. Verbeelden en conceptualiseren
+Welke belangen van de eindgebruiker zijn verwerkt in het concept?
+Welke keuzes heb je gemaakt om het ontwerp zinvol voor en passend te maken bij de doelgroep?
+Competentie C. Prototypen en uitwerken
+Hoe heb je de gekozen oplossingen verwerkt in het prototype?
+Welke (team)afspraken en/of best-practices heb je daarbij gehanteerd?
+Wat heb je gedaan om de functionaliteit en gebruiksvriendelijkheid te optimaliseren?
+Competentie D. Evalueren
+Voldoet je prototype aan de randvoorwaarden die zijn gesteld?
+Hoe heb dit geëvalueerd (test, gebruikersonderzoek)?
+Welke verbeteringen zou je in een volgende iteratie van het ontwerpproces willen doorvoeren?
+Competentie E. samen ontwerpen
+Tijdens de feedbacksessie
+
+licht je jouw verslag toe aan je medestudenten (in jouw team) en de docent.
+Stel je jouw feedbackvragen. Bepaal welke feedback bruikbaar is en verwerk dit in het verslag.
+Geef je feedback aan je medestudenten. Geef constructieve feedback die bijdraagt aan het verbeteren van het eindproduct.
+Stel hulpvragen aan je teamleden. Bij welke aspecten van jouw rol heb je hulp nodig?
 
 week 4,
 In deze week gingen we pas echt aan de slag met onderdelen bouwen. Ik zou het login en submision systeem maken. Maar hier moesten we eerst een mongoDB account aanmaken. Iedereen maakte individueel een server aan op mongoDB. Hierop zette ik snel een aantal voorbeeld gebruikers met een voornaam en een wachtwoord. Nadat ik dit had gedaan wilde ik er eerst voor zorgen dat ik alles kon fetchen. 
