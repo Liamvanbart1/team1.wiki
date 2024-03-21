@@ -8,3 +8,4 @@ deze week zat voornamelijk vol met een hele hoop experimenteren en instaleren va
 Om deze week samen te vatten. Het was een erg leerzame week waarbij we veel hebben geleerd over onderdelen die terug bleven komen in de rest van de weken.
 
 week 4,
+In deze week gingen we pas echt aan de slag met onderdelen bouwen. Ik zou het login en submision systeem maken. Maar hier moesten we eerst een mongoDB account aanmaken. Iedereen maakte individueel een server aan op mongoDB. Hierop zette ik snel een aantal voorbeeld gebruikers met een voornaam en een wachtwoord. Nadat ik dit had gedaan wilde ik er eerst voor zorgen dat ik alles kon fetchen. 
