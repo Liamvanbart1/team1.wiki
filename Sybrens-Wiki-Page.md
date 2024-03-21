@@ -7,7 +7,14 @@ deze week zat voornamelijk vol met een hele hoop experimenteren en instaleren va
 
 We hoefde hierbij ook nog niet heel zwaar na te denken over hoe we alles zo geruiksvriendelijk mogelijk konden maken aangezien we nog niet bezig waren met onderdelen waar gebruiker ooit in aanraking mee zouden komen. Wat we wel deden om onze eigen werkwijze zo efficient mogelijk te. Dit deden we door bijvoorbeeld in onze package nodemon server.js gelijk te stellen aan dev. Hiermee konden we makkelijk de server starten en herstarte die bij elke safe die we maakte. en stelde we een manier van werken en structuur vast die we met zijn allen konden volgen. een voorbeeld van de regel die we hadden ingesteld was om alle constanten van de packages bovenaan te zetten zodat we daar een lijst hadden van alle packages die gebruikt werden en de andere constanten zetten we onder de middleware. Ook zouden we voornamelijk constanten gebruiken en weinig/geen lets. Hiermee konden we met zijn alle makkelijk aan het werk gaan en goed mergen zonder dat er te grote problemen zouden ontstaan.
 
-Om deze week samen te vatten. Het was een erg leerzame week waarbij we veel hebben geleerd over onderdelen die terug bleven komen in de rest van de weken.
+In deze week zijn we ook begonnen om met het gebruiken van mongoDb. Dit was gelukkig niet heel lastig aangezien er goede guides aangeboden werden door mongoDB zelf. De code heb ik zo goed als overgenomen van hun library zelf.
+
+Om deze week samen te vatten. Het was een erg leerzame week waarbij we veel hebben geleerd over onderdelen die terug bleven komen in de rest van de weken. Hiernaast hebben we heel wat voorberijding gedaan voor de rest van de weken.
+
+week 4,
+In week 4 moesten we nog wat inha
+
+
 
 Competentie A. Oriënteren en begrijpen
 Welke producteisen heb je verwerkt in het prototype? 
