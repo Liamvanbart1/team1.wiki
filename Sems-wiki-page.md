@@ -1,0 +1,12 @@
+Week 3: 
+Deze week heb ik veel tijd besteed aan het bedenken van een algemene stijl en gevoel van onze website. Aangezien Ruben, de andere Front-ender, er nog niet is, heb ik daar nog een beetje moeite mee gehad. Ik heb ook nagedacht over de naam van onze website, en met wat overleg van het team zijn we het eens geworden over Pantheon.
+
+Week 4:
+Deze week was Ruben er weer, dus heb ik samen met hem aan de opmaak van de website gezeten in Xd. We hebben uiteindelijk voor een rood kleurenpallet gekozen en het logo gemaakt. Ook hebben we alle schermen gemaakt om ons een beeld te geven bij wat er precies gemaakt moet worden. Ik heb deze week ook aan Ruben uitgelegd wat hij gemist heeft en wat precies onze bedoeling is bij dit vak als Front-enders.
+
+Week 5:
+Deze week ben ik begonnen met het coderen van de website. Ik heb eerst samen met Ruben aan onze Home-page gewerkt en ik heb geprobeerd om onze achtergrond uit Xd na te maken, maar dit is mij niet gelukt. We hebben dan ook de webite https://www.svgbackgrounds.com/set/free-svg-backgrounds-and-patterns/ gevonden, waar we zelf een svg achtergrond kunnen maken en die ons de css code geeft om het in onze eigen code te stoppen. Ik heb dan ook redelijk wat tijd besteed om elk onderdeel van deze code te begrijpen. Ik heb daarnaast ook nog gewerkt aan de login pagina, waar ik een andere svg achtergrond in heb gestopt om wat variatie in de website te stoppen.
+
+Week 6:
+
+
