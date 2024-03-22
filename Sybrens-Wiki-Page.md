@@ -12,7 +12,7 @@ In deze week zijn we ook begonnen om met het gebruiken van mongoDb. Dit was gelu
 Om deze week samen te vatten. Het was een erg leerzame week waarbij we veel hebben geleerd over onderdelen die terug bleven komen in de rest van de weken. Hiernaast hebben we heel wat voorberijding gedaan voor de rest van de weken.
 
 week 4,
-In week 4 moesten we nog wat inha
+In week 4 gingen we pas echt aan de slag met onze individuele onderdelen. Mijn onderdeel was een login en registreer systeem. Mijn eerste doel was om een formulier te maken en wat te kunnen sturen naar de server. Dit was gelukkig niet heel moeilijk aangezien Danny eerder die week liet zien hoe dat zo ongeveer moest. Ik heb geprobeerd de code zo simpel mogelijk te houden en had uiteindelijk voor het sturen naar de server maar 6 lijnen code nodig. Ik maakte een constant van bijde de username en password die ik uit mijn ejs bestand zijn body requesten en daarna heb ik met de tag insertone de text naar de server opgestuurd.
 
 
 
