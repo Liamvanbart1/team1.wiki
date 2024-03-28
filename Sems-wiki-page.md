@@ -10,4 +10,7 @@ Deze week ben ik begonnen met het coderen van de website. Ik heb eerst samen met
 Week 6:
 registreren, aanpassen achtergrond, redesign van de account page op xd, index/landing page
 
+Week 7:
+Afbeeldingen rescalen voor sneller laden en consistentie voor de home pagina zodat elke afbeelding even groot is, account page, ruben geholpen met redesign van home page.
+
 
