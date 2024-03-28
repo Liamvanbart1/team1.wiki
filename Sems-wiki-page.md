@@ -10,7 +10,7 @@ Deze week was Ruben er weer, dus heb ik samen met hem aan de opmaak van de websi
 Hierna hebben we het logo gemaakt. Voor het logo hebben een Pantheon icoon gebruikt met een de tekst "Pantheon" in een Grieks symbolen font. We hebben hiervoor gekozen nadat ik een logo probeerde te maken met gebruik van Griekse pilaren, wat er niet heel erg goed uit kwam. Ook hebben we alle schermen gemaakt om ons een beeld te geven bij wat er precies op elke pagina moet komen te staan en hoeveel pagina's er nodig zijn. 
 
 We hebben ook besloten om de skip knop naar een neutrale knop te veranderen en die duimpjes te vervangen voor andere iconen, die uiteindelijk smileys zijn geworden, waardoor we nu dus 5 verschillende smileys van boos naar blij hebben in de kleuren van rood tot groen om de emotie bij de kleur te laten passen. Als laatst hebben we deze week gewerkt aan de iconen voor de navigatie en heb ik aan Ruben uitgelegd wat hij gemist heeft en wat precies onze bedoeling is bij dit vak als Front-enders, omdat hij best wel veel gemist had.
-
+<br><br><br>
 
 Week 5:
 Deze week ben ik begonnen met het coderen van de website. Ik heb eerst samen met Ruben aan onze Home-page gewerkt en ik heb geprobeerd om onze achtergrond uit Xd na te maken, maar dit is mij niet gelukt. We hebben dan ook de website https://www.svgbackgrounds.com/set/free-svg-backgrounds-and-patterns/ gevonden, waar we zelf een svg achtergrond kunnen maken en die ons de css code geeft om het in onze eigen code te stoppen. Ik heb dan ook redelijk wat tijd besteed om elk onderdeel van deze code te begrijpen. Ik heb daarnaast ook nog gewerkt aan de login pagina, waar ik een andere svg achtergrond in heb gestopt om wat variatie in de website te stoppen.
