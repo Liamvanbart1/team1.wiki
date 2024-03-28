@@ -11,6 +11,6 @@ Week 6:
 registreren, aanpassen achtergrond, redesign van de account page op xd, index/landing page, samen met syb nog ff een overzicht gemaakt
 
 Week 7:
-Afbeeldingen rescalen voor sneller laden en consistentie voor de home pagina zodat elke afbeelding even groot is, account page, ruben geholpen met redesign van home page.
+Afbeeldingen rescalen voor sneller laden en consistentie voor de home pagina zodat elke afbeelding even groot is, account page, Ruben geholpen met redesign van home page. had geen inspiratie voor de account page, dus heb om wat hulp voor inspiratie gevraagd aan Sybren, die gaf me wat ideeën om aan te werken.
 
 
