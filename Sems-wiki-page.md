@@ -8,5 +8,6 @@ Week 5:
 Deze week ben ik begonnen met het coderen van de website. Ik heb eerst samen met Ruben aan onze Home-page gewerkt en ik heb geprobeerd om onze achtergrond uit Xd na te maken, maar dit is mij niet gelukt. We hebben dan ook de webite https://www.svgbackgrounds.com/set/free-svg-backgrounds-and-patterns/ gevonden, waar we zelf een svg achtergrond kunnen maken en die ons de css code geeft om het in onze eigen code te stoppen. Ik heb dan ook redelijk wat tijd besteed om elk onderdeel van deze code te begrijpen. Ik heb daarnaast ook nog gewerkt aan de login pagina, waar ik een andere svg achtergrond in heb gestopt om wat variatie in de website te stoppen.
 
 Week 6:
+registreren, aanpassen achtergrond, redesign van de account page op xd, index/landing page
 
 
