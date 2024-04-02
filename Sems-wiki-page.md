@@ -4,7 +4,7 @@ Deze week heb ik veel tijd besteed aan het bedenken van een algemene stijl en ge
 Ook kwam er bij het idee generatie als uit dat we meer wilde dan alleen een like en dislike knop, dus ben heb ik gekozen voor 5 knoppen voor ons beoordelingssysteem, namelijk een super like, like, dislike, super dislike en een skip knop. Ik heb ook een kleurenpallet gevonden op het internet met wat bruin/beige tinten, wat we deed denken aan het type stenen bij het pantheon.
 <br><br><br>
 
-Week 4:
+<h2>Week 4:</h2>
 Deze week was Ruben er weer, dus heb ik samen met hem aan de opmaak van de website gezeten in Xd. We begonnen met het kiezen van een definitief kleuren pallet. Na wat experimenteren met een blauw en een paars thema hebben we uiteindelijk voor een rood kleurenpallet gekozen. We hebben het pallet wat ik heb gevonden vervangen, omdat de kunst nog steeds goed zichtbaar is op het rood, maar niet te veel afleid van de kunst zelf. Ik heb daarna van een effen kleur een patroon gemaakt voor de achtergrond, zodat de website niet zo saai is.
 
 Hierna hebben we het logo gemaakt. Voor het logo hebben een Pantheon icoon gebruikt met een de tekst "Pantheon" in een Grieks symbolen font. We hebben hiervoor gekozen nadat ik een logo probeerde te maken met gebruik van Griekse pilaren, wat er niet heel erg goed uit kwam. Ook hebben we alle schermen gemaakt om ons een beeld te geven bij wat er precies op elke pagina moet komen te staan en hoeveel pagina's er nodig zijn. 
@@ -12,15 +12,15 @@ Hierna hebben we het logo gemaakt. Voor het logo hebben een Pantheon icoon gebru
 We hebben ook besloten om de skip knop naar een neutrale knop te veranderen en die duimpjes te vervangen voor andere iconen, die uiteindelijk smileys zijn geworden, waardoor we nu dus 5 verschillende smileys van boos naar blij hebben in de kleuren van rood tot groen om de emotie bij de kleur te laten passen. Als laatst hebben we deze week gewerkt aan de iconen voor de navigatie en heb ik aan Ruben uitgelegd wat hij gemist heeft en wat precies onze bedoeling is bij dit vak als Front-enders, omdat hij best wel veel gemist had.
 <br><br><br>
 
-Week 5:
+<h2>Week 5:</h2>
 Deze week ben ik begonnen met het coderen van de website. Ik heb eerst samen met Ruben aan onze Home-page gewerkt en ik heb geprobeerd om onze achtergrond uit Xd na te maken, maar dit is mij niet gelukt. We hebben dan ook de website https://www.svgbackgrounds.com/set/free-svg-backgrounds-and-patterns/ gevonden, waar we zelf een svg achtergrond kunnen maken en die ons de css code geeft om het in onze eigen code te stoppen. Ik heb dan ook redelijk wat tijd besteed om elk onderdeel van deze code te begrijpen. Ik heb daarnaast ook nog gewerkt aan de login pagina, waar ik een andere svg achtergrond in heb gestopt om wat variatie in de website te stoppen.
 
 
-Week 6:
+<h2>Week 6:</h2>
 registreren, aanpassen achtergrond, redesign van de account page op xd, index/landing page, samen met syb nog ff een overzicht gemaakt
 
 
-Week 7:
+<h2>Week 7:</h2>
 Afbeeldingen rescalen voor sneller laden en consistentie voor de home pagina zodat elke afbeelding even groot is, account page, Ruben geholpen met redesign van home page. had geen inspiratie voor de account page, dus heb om wat hulp voor inspiratie gevraagd aan Sybren, die gaf me wat ideeën om aan te werken.
 
 
