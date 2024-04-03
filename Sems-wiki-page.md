@@ -23,4 +23,7 @@ registreren, aanpassen achtergrond, redesign van de account page op xd, index/la
 <h2>Week 7:</h2>
 Afbeeldingen rescalen voor sneller laden en consistentie voor de home pagina zodat elke afbeelding even groot is, account page, Ruben geholpen met redesign van home page. had geen inspiratie voor de account page, dus heb om wat hulp voor inspiratie gevraagd aan Sybren, die gaf me wat ideeën om aan te werken.
 
+<h2>Week 8:</h2>
+css code opschonen, html op index wat opruimen, like animatie, afbeelding naar checkbox op register, account edit.
+
 
