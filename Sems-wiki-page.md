@@ -18,9 +18,10 @@ Deze week ben ik begonnen met het coderen van de website. Ik heb eerst samen met
 
 <h2>Week 6:</h2>
 registreren, aanpassen achtergrond, redesign van de account page op xd, index/landing page, samen met syb nog ff een overzicht gemaakt.
-Ik wilde graag de achtergrond van onze website aanpassen, omdat ik vind dat hij niet helemaal paste bij de app die we aan het maken waren. Ik heb daarom de achtergrond een lichtere kleur gemaakt. Dit heb ik aan twee teamgenoten laten zien om te testen of dit een betere optie was. Maar hier kwam uit:
-Bij de eerste achtergrond vonden beide personen dat de kleur wat aan de donkere kant was, waardoor ze dus iets lichters wilde.
-Bij de tweede achtergrond vonden beide personen juist weer dat de kleur wat te fel was
+<br>
+Ik wilde graag de achtergrond van onze website aanpassen, omdat ik vind dat hij niet helemaal paste bij de app die we aan het maken waren. Ik heb daarom de achtergrond een lichtere kleur gemaakt. Dit heb ik aan twee teamgenoten laten zien om te testen of dit een betere optie was. Maar hier kwam uit:<br>
+- Bij de eerste achtergrond vonden beide personen dat de kleur wat aan de donkere kant was, waardoor ze dus iets lichters wilde.<br>
+- Bij de tweede achtergrond vonden beide personen juist weer dat de kleur wat te fel was.<br>
 Ik heb dus ervoor gekozen een tussenweg te kiezen. Dit werd later ook weer goedgekeurd door de teamgenoten die ik hiervoor had gesproken.
 
 
