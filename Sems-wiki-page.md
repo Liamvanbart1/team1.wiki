@@ -30,6 +30,6 @@ Ik heb dus ervoor gekozen een tussenweg te kiezen. Dit werd later ook weer goedg
 Afbeeldingen rescalen voor sneller laden en consistentie voor de home pagina zodat elke afbeelding even groot is, account page, Ruben geholpen met redesign van home page. had geen inspiratie voor de account page, dus heb om wat hulp voor inspiratie gevraagd aan Sybren, die gaf me wat ideeën om aan te werken.
 
 <h2>Week 8:</h2>
-css code opschonen, html op index wat opruimen, like animatie, afbeelding naar checkbox op register, account edit.
+css code opschonen, html op index wat opruimen, like animatie, account edit styling, logo naar juiste svg aanpassen, fotos voor nieuwe kunstwerken toegevoegd.
 
 
