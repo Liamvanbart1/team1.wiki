@@ -1,5 +1,5 @@
-##  In deze wiki geef ik per week aan wat ik heb gedaan en hoe dit aansluit bij de competenties. De competenties die we tijdens dit project moeten leren zijn als volgt: 
-### 
+In deze wiki geef ik per week aan wat ik heb gedaan en hoe dit aansluit bij de competenties. De competenties die we tijdens dit project moeten leren zijn als volgt: 
+
 A. Oriënteren en begrijpen
 B. Verbeelden en conceptualiseren
 C. Prototypen en uitwerken
