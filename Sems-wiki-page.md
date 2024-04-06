@@ -19,10 +19,18 @@ Deze week ben ik begonnen met het coderen van de website. Ik heb eerst samen met
 <h2>Week 6:</h2>
 registreren, aanpassen achtergrond, redesign van de account page op xd, index/landing page, samen met syb nog ff een overzicht gemaakt.
 <br>
+Ik begon deze week met het maken van de registreren pagina. Na het besproken te hebben met mijn team heb ik ervoor gekozen om de opmaak hetzelfde te maken als de login pagina die ik vorige week heb gemaakt, omdat deze eigenlijk onderdeel zijn van hetzelfde deel van de website. Wel heb ik op de registreren pagina de text "Create a Pantheon account to view your favorite art." gezet om mogelijke verwarring te verminderen.
+<br>
 Ik wilde graag de achtergrond van onze website aanpassen, omdat ik vind dat hij niet helemaal paste bij de app die we aan het maken waren. Ik heb daarom de achtergrond een lichtere kleur gemaakt. Dit heb ik aan twee teamgenoten laten zien om te testen of dit een betere optie was. Maar hier kwam uit:<br>
 - Bij de eerste achtergrond vonden beide personen dat de kleur wat aan de donkere kant was, waardoor ze dus iets lichters wilde.<br>
 - Bij de tweede achtergrond vonden beide personen juist weer dat de kleur wat te fel was.<br>
 Ik heb dus ervoor gekozen een tussenweg te kiezen. Dit werd later ook weer goedgekeurd door de teamgenoten die ik hiervoor had gesproken.
+<br>
+Mijn volgende taak deze week was om de account pagina te gaan maken, maar na het bekijken op Xd, kwam ik erachter dat Ruben en ik hier nog niet heel erg veel aandacht in besteed hebben. Ik heb daardoor ervoor gekozen om de pagina eerst goed te designen in Xd, waar ik iegenlijk best lan op vast zat. Dit kwam omdat ons account er eigenlijk alleen is om je favoriete kunstwerken op te slaan in je likes, zodat je ze makkelijk terug kan vinden, want een cashe zou resetten na een tijdje waardoor deze gegevens weg zouden zijn. De enige content die ik dus had om op de account page te zetten waren de gebruikers gegevens. Ik heb dus veel gespeeld met hoe ik deze ruimte in moest delen met zou weinig content. Uit eindelijk ben ik op dit ontwerp gekomen, waar het team redelijk over te spreken was. Aangezien het zo lang duurde voor mij om op dit design te komen, was Liam al begonnen met het schrijven van de back-end code voor deze pagina, dus heb ik er deze week niet aan kunnen zitten.
+<br>
+Ik heb dus gekozen om aan de index/landings pagina te gaan werken. Ook deze nem een vergelijkbare stijl aan als de login pagina, omdat deze ook deel is van het inloggen onderdeel van de website.
+<br>
+Als laatst heb ik op vrijdag nog even met Syb gezeten aan een overzicht van wat er nog gemaakt moest worden. Hier hebben we gekeken naar welke onderdelen af waren en aan welke nog gewerkt moest worden, wat niet helemaal duidelijk was tussen de front- en back-enders. We hebben hier ook gekeken of we mogelijk nog wat functionaliteit mistte in onze website, en zo zijn we eruit gekomen dat we het idee van de musea pagina wat om moesten gooien. We kwamen met het idee om je likes invloed te geven in de musea die je te zien krijgt. Zo besloten we dat van links naar recht, onze beoordelingsknoppen een waarde kregen van -2 tot 2. Deze waardes werden dan bij elkaar opgeteld om een rating van een museum te krijgen. Dus als je 3 schilderijen beoordeeld uit het van Gogh museum, zou het museum het gemiddelde aantal punten van die 3 beoordelingen krijgen.
 
 
 
