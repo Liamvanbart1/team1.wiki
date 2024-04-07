@@ -27,5 +27,8 @@ Deze week ben ik begonnen met het maken van mijn functie namelijk het registeren
 De competenties die deze week naar voren zijn gekomen: 
 
 # Week 6
+Deze week ben ik begonnen met Express sessions de eerste les van de week kreeg ik te horen dat het vrij makkelijk zou moeten zijn om dit te installeren en werkend te krijgen in eerste instantie leek mij dit dus ook zo. Toch had ik moeite met het begrijpen hoe de sessions werkte door hulp van de docenten en ChatGPT kreeg ik het wel werkend maar hoe en wat er precies gebeurde was in het begin van de week nog onduidelijk. Later in de week hadden we nog een les waarin het duidelijk werd wat sessions precies doet en wat het voordeel hieraan is ik had namelijk het idee om de ID van de gebruiker uit de url te halen wanneer deze zijn/haar account wil aanpassen. Danny had hier commentaar op en zei dat dit wel kan maar dat niet mooi is en ook niet beste manier daarom kon ik beter Sessions gebruiken hierin kan je dus als de gebruiker inlogt een globale variabele maken waarin je de ID van de gebruiker opslaat zodat je deze later weer kan gebruiken om bijvoorbeeld de bijpassende data uit de database te halen. Ik kreeg eerst een aantal foutmeldingen maar uiteindelijk is het gelukt om dit op te slaan in de Session in de vorm van `const users = await collection.findOne({ "_id": objectId }); res.render('account', {name, users });`
+
+# Week 7 
 
 
