@@ -126,4 +126,62 @@ Height: 6em;
 }
 
 ```
+Ik heb ook bij de homepage een aanpassing gemaakt waarbij de beschrijving niet meer in de foto te zien was maar in een tekstvak er onder. Dit heb ik gedaan door en div te maken die heet artwork-discription binnen in de parent artwork-container, hiervoor heb ik nieuwe css gemaakt zodat de afbeelding en text netjes eruit ziet: 
 
+``` <div class="artwork-container">
+            <% const randomArtworkIndex = Math.floor(Math.random() * artwork.arts.length); %>
+            <!-- Hier de afbeelding van het kunstwerk, indien beschikbaar -->
+            <img src="/uploads/<%= artwork.arts[randomArtworkIndex]._id %>.jpg" alt="<%= artwork.arts[randomArtworkIndex].kunstwerk %>">
+            <div class="artwork-description">
+                <p> <%= artwork.arts[randomArtworkIndex].kunstwerk %></p>
+                <p> <%= artwork.arts[randomArtworkIndex].artiest %> - <%= artwork.arts[randomArtworkIndex].jaartal %></p>
+                <p> <%= artwork.museum %>, <%= artwork.locatie %></p>
+
+            </div>
+        </div>
+
+/* Home page */
+.artwork-container {
+    position: relative;
+    text-align: center;
+    border: none;
+    justify-content: space-between;
+}
+
+.artwork-container img {
+    display: block;
+    /* Zorg ervoor dat de afbeelding een blokelement is */
+    width: 100%;
+    /* Laat de afbeelding de volledige breedte van de container innemen */
+    height: 25em;
+    object-fit: cover;
+    /* Behoud de aspect ratio van de afbeelding en bedek de container */
+    border-radius: 1em 1em 0em 0em;
+}
+
+
+
+.artwork-description {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3em;
+    padding: 1.3em 1em;
+    text-align: left;
+    background-color: #F9F7EF;
+    color: #000000;
+    border-radius: 0em 0em 1em 1em;
+    height: fit-content;
+
+}
+
+.artwork-description p:first-child {
+    font-weight: bold;
+}
+
+
+.artwork-description p:nth-child(3) {
+    font-style: italic;
+
+}
+
+``` 
