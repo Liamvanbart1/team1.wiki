@@ -82,6 +82,26 @@ Ik ben daarna gaan werken aan het account aanpassen stukje van de account pagina
 <br><br>
 Ik heb ook gewerkt aan het maken van de like animaties voor het homescherm. Ik had geen idee hoe ik dit moest doen, dus ik heb online gekeken naar inspiratie. Ik vond toen een git repository met de code voor een animatie die heel erg veel leek op tinders swipe animatie. Niet wetende hoe ik dit zou implementeren met onze webpagina heb ik deze code aan ChatGPT gegeven en gevraagd of die het voor me zou kunnen toepassen, wat niet het geval was. Ik kwam toen op het idee om een kleur op de achtergrond te doen op basis van elke knop. Rood voor de meest linkse knop tot groen voor de meest rechter. <br>Dit deed ik door elke knop een data-rating te geven, en die ratings te linken aan een css class met de kleuren die ik wilde. Ik heb daarna met een switch case de classes en de ratings gelinkt, zodat de juiste kleuren worden weer gegeven bij de juiste knoppen. Ik zag hier ook dat een delay in de javascript zetten om de animatie langer te laten duren niet hielp, omdat het volgende element uit onze database te snel werd ingeladen. Ik heb toen even met Syb gezeten, die een delay toevoegde in de back-end code van 360ms, waarvan hij zei dat dat de standaard was voor de meeste animaties. Dit zorgde ervoor dat de animatie soepel afspeelde na nog wat kleine aanpassinkjes.
 <br><br>
+switch (rating) {
+      case 'super-dislike':
+        body.classList.add('super-dislike-flash', 'rating-flash');
+        break;
+      case 'dislike':
+        body.classList.add('dislike-flash', 'rating-flash');
+        break;
+      case 'neutral':
+        body.classList.add('neutral-flash', 'rating-flash');
+        break;
+      case 'like':
+        body.classList.add('like-flash', 'rating-flash');
+        break;
+      case 'super-like':
+        body.classList.add('super-like-flash', 'rating-flash');
+        break;
+      default:
+        break;
+    }
+<br><br>
 Ik heb voor deze animatie gekozen, zodat de gebruiker nog een visuele feedback krijgt bij wat er gebeurt. Voor deze animatie kon de gebruiker niet zien dat hun mening van het schilderij is opgeslagen zonder naar de likes pagina te gaan. Door het toevoegen van deze animatie kan de gebruiker zien dat het systeem hun mening heeft ontvangen met het flitsen van de kleur van de corresponderende ratings knop.
 <br><br>
 Ik heb hierna nog een extra set aan afbeeldingen op formaat gemaakt, zoals ik ook al in week 7 heb gedaan. Dit kwam omdat sommige musea wat weinig kunstwerken had, waardoor de rating voor die musea soms wat lang zouden duren voordat ze zouden updaten. Ik heb ook de fotos van de musea zelf op formaat gemaakt, omdat deze tot nu toe nog gebruik maakte van placeholders. Ook heb het logo naar een goede svg geüpdate. De tekst in de svg was nog steeds een font, waardoor het logo bij mensen zonder het font er nog raar uit zag. Ik heb dus de letters omgezet naar vormen zodat iedereen het logo ziet zoals bedoeld is.<br><br>
