@@ -14,7 +14,7 @@ Deze week ben ik begonnen met het coderen van de website. Ik heb eerst samen met
 <br><br><br>
 
 <h2>Week 6:</h2>
-Ik begon deze week met het maken van de registreren pagina. Na het besproken te hebben met mijn team heb ik ervoor gekozen om de opmaak hetzelfde te maken als de login pagina die ik vorige week heb gemaakt, omdat deze eigenlijk onderdeel zijn van hetzelfde deel van de website. Wel heb ik op de registreren pagina de text "Create a Pantheon account to view your favorite art." gezet om mogelijke verwarring te verminderen.
+Ik begon deze week met het maken van de registreren pagina. Na het besproken te hebben met mijn team heb ik ervoor gekozen om de opmaak hetzelfde te maken als de login pagina die ik vorige week heb gemaakt, omdat deze eigenlijk onderdeel zijn van hetzelfde deel van de website. Wel heb ik op de registreren pagina de tekst "Create a Pantheon account to view your favorite art." gezet om mogelijke verwarring te verminderen.
 <br><br>
 Ik wilde graag de achtergrond van onze website aanpassen, omdat ik vind dat hij niet helemaal paste bij de app die we aan het maken waren. Ik heb daarom de achtergrond een lichtere kleur gemaakt. Dit heb ik aan twee teamgenoten laten zien om te testen of dit een betere optie was. Maar hier kwam uit:<br>
 - Bij de eerste achtergrond vonden beide personen dat de kleur wat aan de donkere kant was, waardoor ze dus iets lichters wilde.<br>
