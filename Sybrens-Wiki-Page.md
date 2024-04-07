@@ -91,4 +91,28 @@ In deze week heb ik dus voornamelijk samen met de andere teamgenoten gekeken naa
 Nadat we hier aan hadden gewerkt ging ik door naar plaatjes in het tweede onderdeel plakken van het registratie formulier. Dit bleek alleen een stuk moeilijker te zijn dan ik had verwacht. Onze database was namelijk op zo een manier opgebouwd dat alle kunstwerken en plaatjes binnen in een aray zaten die in een object zat. Hierdoor kon je niet simnpelweg een foreach functie schrijven. Hiermee zat ik voor een erg lange tijd mee te worstellen aangezien ik niet begreep waarom een functie die ik erg vaak had gebruikt om usernames op te halen uit de server niet werkte op de id's. Ik heb eerst nog een tijdje met een klasgenoot gesproken en gekeken naar hoe ik de ID's uit de server kon halen. Maar toen we na anderhalf uur niet met een oplossing konden komen stapte ik naar Danny toe. Die gaf aan dat ik gebruik kon maken van een for-in loop om in de objecten te komen zodat ik bij de ID's kon. Met deze informatie ging ik naar de volgende week toe en moest ik kijken hoe ik deze informatie ging gebruiken om mijn doel te berijken.
 
 <h2>week 8</h2>
+In deze week heb ik de extra stap bij het submision systeem gemaakt. Dit ging eerst helemaal niet goed. Nadat ik had gehoord dat ik moest kijken naar for in loops ben ik dat uit gaan proberen. Maar ik kwam er niet echt verder mee. Ik kon uiteindelijk voor elkaar krijgen om plaatjes op de website te krijgen maar ik wou ook graag de ID mee sturen met de gebruiker. Dit was het plan omdat je dan aan iedere individiuele gebruiker de ID van jouw voorkeurende schilderijen koppellen. Hier sprak ik later nog over met Danny die uiteindelijk met een makkelijkere optie dan met de for-in loop werken. Namelijk met map. De code kwam er dan zo uit te zien:
 
+    const allIds = museumData.flatMap(artwork => artwork.arts.map(art => art._id));
+    res.render('register', { name, allIds }); // Pass allIds to the template
+
+Hiermee maken we een nieuw constant waar we alle kunststukken in een array worden gezet. Nu kon ik gewoon alles met een res.render naar de register orute sturen en kon ik daar gebruik gaan maken van alle ID's. Hiermee kon ik heel simpel alle id's pakken die nodig had en in er in zetten. Hiermee hoefde ik alleen nog een stukje code te schrijven waardoor ook de ID's mee worden gestuurd.
+Dat gebeurt hier:
+
+  const { username, password, email, phonenumber, images } = req.body;
+
+  try {
+      const hashedPassword = await bcrypt.hash(password, saltRounds);
+
+      await collection.insertOne({ username, password: hashedPassword, email, phonenumber, images });
+
+Hiermee halen we de plaatjes op en inserten we die samen met de rest in de server. Hiermee was mijn omderdeel voledig af. 
+In dit project heb ik dus gewerkt aan:
+<ul>
+<li>een registreer systeem die data naar de server stuurt</li>
+<li>Een login systeem die de data checked en inlogd op een bepaald account</li>
+<li>Het hashen van wachtwoorden</li>
+<li>Het valideren van de fomrulieren en error messages maken</li>
+<li>Het installeren van alle packages</li>
+<li>images in het submision systeem zetten.</li>
+</ul>
