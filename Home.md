@@ -46,6 +46,13 @@ De afspraken die we hebben gemaakt over onze javascript, html en css.
 - We maken Sybren verantwoordelijk voor het pullen en mergen van code.
 - 
 
+
+Style Guide:
+Font: Montserrat
+
+<img width="506" alt="Screenshot 2024-04-07 at 21 49 24" src="https://github.com/Liamvanbart1/team1/assets/120381973/f1b74380-e758-4a2c-94db-17ae12394d9b">
+
+
 Dit moet in de Wiki
 
 Features 
