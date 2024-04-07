@@ -103,6 +103,10 @@ Om de p's in de div apart te stylen heb ik gebruik gemaakt van pseudoclasses zoa
 }
 ```
  
+Dit is hoe de Teskt box met afbeeldingen er uiteindelijk uit is komen te zien: 
+
+![image4](https://github.com/Liamvanbart1/team1/assets/120382078/e29eb2d7-ef6b-4fba-88c8-830e426ce5b3)
+
 
 De musea page moest ook tekst boxen krijgen die praktisch het zelfde zijn als op de like page maar ik heb de namen van de classes moeten veranderen zodat ik deze wel apart kon stijlen van de likes page als dat later nog nodig blijkt te zijn. De content die op de paginas komt wordt ingevuld door de back-enders.
 
