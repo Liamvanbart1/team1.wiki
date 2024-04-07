@@ -46,6 +46,14 @@ Mijn volgende taak deze week was om de account pagina te gaan maken, maar na het
 Ik heb dus gekozen om aan de index/landings pagina te gaan werken. Ook deze nem een vergelijkbare stijl aan als de login pagina, omdat deze ook deel is van het inloggen onderdeel van de website.
 <br><br>
 Als laatst heb ik op vrijdag nog even met Syb gezeten aan een overzicht van wat er nog gemaakt moest worden. Hier hebben we gekeken naar welke onderdelen af waren en aan welke nog gewerkt moest worden, wat niet helemaal duidelijk was tussen de front- en back-enders. We hebben hier ook gekeken of we mogelijk nog wat functionaliteit mistte in onze website, en zo zijn we eruit gekomen dat we het idee van de musea pagina wat om moesten gooien. We kwamen met het idee om je likes invloed te geven in de musea die je te zien krijgt. Zo besloten we dat van links naar recht, onze beoordelingsknoppen een waarde kregen van -2 tot 2. Deze waardes werden dan bij elkaar opgeteld om een rating van een museum te krijgen. Dus als je 3 schilderijen beoordeeld uit het van Gogh museum, zou het museum het gemiddelde aantal punten van die 3 beoordelingen krijgen.
+
+<img width="389" alt="Screenshot 2024-04-07 at 21 15 20" src="https://github.com/Liamvanbart1/team1/assets/120381973/b70fdc93-abf7-4a8b-8bfb-f025f3b68f60">
+<img width="391" alt="Screenshot 2024-04-07 at 21 16 07" src="https://github.com/Liamvanbart1/team1/assets/120381973/361d974b-9f75-4c6f-865a-21d479659672">
+
+<img width="578" alt="Screenshot 2024-04-07 at 21 15 42" src="https://github.com/Liamvanbart1/team1/assets/120381973/294eba29-6574-4002-8c08-bb7c77f47f26">
+
+
+
 <br><br><br>
 
 
