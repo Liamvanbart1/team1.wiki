@@ -16,9 +16,8 @@ Hierna hebben we het logo gemaakt. Voor het logo hebben een Pantheon icoon gebru
 We hebben ook besloten om de skip knop naar een neutrale knop te veranderen en die duimpjes te vervangen voor andere iconen, die uiteindelijk smileys zijn geworden, waardoor we nu dus 5 verschillende smileys van boos naar blij hebben in de kleuren van rood tot groen om de emotie bij de kleur te laten passen. Dit hebben gedaan zodat alle iconen gelijk zijn. Omdat we eerst allerlei verschillende soorten iconen hebben gebruikt. Dit zorgt ervoor dat het duidelijk is voor de gebruiker dat je een beoordeling van goed naar slecht geeft.<br><br>
 Als laatst hebben we deze week gewerkt aan de iconen voor de navigatie en heb ik aan Ruben uitgelegd wat hij gemist heeft en wat precies onze bedoeling is bij dit vak als Front-enders, omdat hij best wel veel gemist had.<br>
 
-<img width="488" alt="Screenshot 2024-04-07 at 20 13 24" src="https://github.com/Liamvanbart1/team1/assets/120381973/e2bad851-806d-4729-820b-d02ca92348a9">
+<img width="488" alt="Screenshot 2024-04-07 at 20 13 24" src="https://github.com/Liamvanbart1/team1/assets/120381973/e2bad851-806d-4729-820b-d02ca92348a9"><img width="187" alt="Screenshot 2024-04-07 at 20 17 09" src="https://github.com/Liamvanbart1/team1/assets/120381973/4fe748f5-203b-4d90-9408-8a9307f9d63f">
 <img width="595" alt="Screenshot 2024-04-07 at 20 15 05" src="https://github.com/Liamvanbart1/team1/assets/120381973/9e32b76f-0cb1-4d34-b752-57362e75e952">
-<img width="187" alt="Screenshot 2024-04-07 at 20 17 09" src="https://github.com/Liamvanbart1/team1/assets/120381973/4fe748f5-203b-4d90-9408-8a9307f9d63f">
 <img width="584" alt="Screenshot 2024-04-07 at 20 15 26" src="https://github.com/Liamvanbart1/team1/assets/120381973/373fb3ec-0425-4569-862b-9e4e1db58432"><img width="198" alt="Screenshot 2024-04-07 at 20 12 58" src="https://github.com/Liamvanbart1/team1/assets/120381973/1da97cf2-e52a-4574-ac5d-43fb2f729185">
 
 <br><br><br>
