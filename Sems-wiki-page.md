@@ -29,6 +29,8 @@ Ik heb daarnaast ook nog gewerkt aan de login pagina, waar ik een andere svg ach
 <br>
 <img width="224" alt="Screenshot 2024-04-07 at 20 19 41" src="https://github.com/Liamvanbart1/team1/assets/120381973/f7cc4392-155c-4735-b976-817f3b9835e4">
 <img width="224" alt="Screenshot 2024-04-07 at 21 13 36" src="https://github.com/Liamvanbart1/team1/assets/120381973/db819a35-c0f1-4fe0-a09e-40eaa763326d">
+<img width="224" alt="Screenshot 2024-04-07 at 21 13 36" src=https://github.com/Liamvanbart1/team1/assets/120381973/577a3cf5-a86d-415b-bf0f-d439fa260c28">
+
 
 
 <br><br><br>
