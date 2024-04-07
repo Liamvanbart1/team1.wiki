@@ -68,8 +68,8 @@ Met de nieuwe afbeeldingen geïmplementeerd in de home pagina van de website, kw
 Ik ben later nog verder gaan werken aan de account pagina, waar ik nog steeds vast op zat. Met wat hulp en wat ideeën van Syb ben ik uiteindelijk op een ontwerp gekomen voor deze pagina in Xd, en heb ik deze dan ook nagemaakt in visual studio. Ik heb gekozen voor witte lijnen om de gegevens heen. Hier ben ik op gekomen nadat ik ze eerst in een wit blokje had gezet, waarop Syb zei dat het een beetje te veel leek op onze input forms die gebruikt werden op de login pagina's.<br> De logout knop heb ik wit gemaakt met rode tekst, om als een soort waarschuwing tegen de gebruiker te vertellen dat er iets gebeurd als er op deze knop word gedrukt. Ik heb dit design laten zien aan Syb, die zei dat de knop wat dicht op de rest van de gegevens stond, en mij aanraadde om deze wat verder omlaag te zetten, zodat er nog duidelijker word gemaakt dat het een knop is.<br>
 Ik vond ook dat de achtergrond die we gebruiken op de rest van onze pagina's niet goed werkte op deze pagina, dus heb ik nog even op de svg-background website gekeken en heb ik het ontwerp nog een keer aangepast.<br><br>
 
-<img width="1042" alt="Screenshot 2024-04-07 at 21 22 52" src="https://github.com/Liamvanbart1/team1/assets/120381973/f02e3702-4491-4c0c-9f3c-e70cf7ed0063">
-<img width="390" alt="Screenshot 2024-04-07 at 21 25 37" src="https://github.com/Liamvanbart1/team1/assets/120381973/a3988c5c-44d0-4825-a064-1645a45b6a48">
+<img width="700" alt="Screenshot 2024-04-07 at 21 22 52" src="https://github.com/Liamvanbart1/team1/assets/120381973/f02e3702-4491-4c0c-9f3c-e70cf7ed0063">
+<img width="224" alt="Screenshot 2024-04-07 at 21 25 37" src="https://github.com/Liamvanbart1/team1/assets/120381973/a3988c5c-44d0-4825-a064-1645a45b6a48">
 
 
 <br><br><br>
