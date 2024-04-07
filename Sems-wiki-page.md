@@ -8,6 +8,7 @@ Ook kwam er bij het idee generatie als uit dat we meer wilde dan alleen een like
 
 
 
+
 <br><br><br>
 
 <h2>Week 4:</h2>
@@ -27,7 +28,7 @@ Deze week ben ik begonnen met het coderen van de website. Ik heb eerst samen met
 Ik heb daarnaast ook nog gewerkt aan de login pagina, waar ik een andere svg achtergrond in heb gestopt om wat variatie in de website te stoppen en omdat ik onze huidige achtergrond te druk vond voor een login scherm. De login pagina zelf heb een beetje gefreestyled, omdat Ruben en ik compleet vergeten zijn om hier een design voor te maken. Ik heb ervoor gekozen om een welkom tekst op de pagina te zetten met simpele gebruikersnaam en wachtwoord velden.
 
 <img width="224" alt="Screenshot 2024-04-07 at 20 19 41" src="https://github.com/Liamvanbart1/team1/assets/120381973/f7cc4392-155c-4735-b976-817f3b9835e4">
-
+<img width="391" alt="Screenshot 2024-04-07 at 21 13 36" src="https://github.com/Liamvanbart1/team1/assets/120381973/db819a35-c0f1-4fe0-a09e-40eaa763326d">
 
 
 <br><br><br>
