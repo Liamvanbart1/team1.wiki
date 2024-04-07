@@ -15,7 +15,10 @@ We hebben ook goed nagedacht over de achtergrond, het was erg lastig om en mooie
 Ik ben ook begonnen aan het maken van de likes-page en de musea-page, De vormgeving voor deze twee paginas is bijna het zelfde. Boven aan de pagina's is een searchbar met sorteer opties te zien. Ik heb de vormgeving hiervoor gemaakt met door research te doen op plekken zoals codepen en w3schools en daaruit de juiste informatie te gebruiken om de searchbar te maken. De main content op de likes page zijn de schilderijen met tekst er naast en de gegeven rating. Dit heb ik gedaan door en div te maken die like-box heet, dit is de container met de div's text-content en smiley-likepage-image. Dit heb ik met display flex en align-items:flex-start; naast elkaar laten staan zodat de afbeelding links komt te staan met de tekst in het midden en rechts de smiley:
 
 
-```<div class="like-box">
+```
+
+
+<div class="like-box">
     <img src="/uploads/<%= artwork._id %>.jpg" alt="<%= artwork.kunstwerk %>">
     <div class="text-content">
         <p><%= artwork.kunstwerk %></p>
