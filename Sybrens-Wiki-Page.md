@@ -88,30 +88,7 @@ In week 7 heb ik voornamelijk een tijdje gewerkt aan alle code die ik in de vori
 </ul>
 
 In deze week heb ik dus voornamelijk samen met de andere teamgenoten gekeken naar de stukken waar onze stukken overlapte. Hier zorgde we ervoor dat we elkaars delen snapte en konden gebruiken. Dit was een leuk stuk samenwerking waar we gezamelijk aan onderdelen konden werken. Een perfect voorbeeld hiervan is hoe ik de hash code begreep en Liam de sesions goed begreep en we samen konden kijken naar hoe we data konden veranderen. Hierin konden we bijde onze expertises waar we afgelopen weken aan hebben gewerkt in een stoppen. 
-Nadat we hier aan hadden gewerkt ging ik door naar plaatjes in het tweede onderdeel plakken van het registratie formulier. Dit bleek alleen een stuk moeilijker te zijn dan ik had verwacht. Onze database was namelijk op zo een manier opgebouwd dat alle kunstwerken en plaatjes binnen in een aray zaten die in een object zat. Hierdoor kon je niet simnpelweg een foreach functie schrijven. Hiermee zat ik voor een erg lange tijd mee te worstellen aangezien ik niet begreep waarom een functie die ik erg vaak had gebruikt om usernames op te halen uit de server niet werkte op de id's. Ik heb eerst nog een tijdje met een klasgenoot gesproken en gekeken naar hoe ik de ID's uit de server kon halen. Maar toen we na anderhalf uur niet met een oplossing konden komen stapte ik naar Danny toe. Die gaf aan dat ik gebruik kon maken van een for-in loop om in de objecten te komen zodat ik bij de ID's kon. 
+Nadat we hier aan hadden gewerkt ging ik door naar plaatjes in het tweede onderdeel plakken van het registratie formulier. Dit bleek alleen een stuk moeilijker te zijn dan ik had verwacht. Onze database was namelijk op zo een manier opgebouwd dat alle kunstwerken en plaatjes binnen in een aray zaten die in een object zat. Hierdoor kon je niet simnpelweg een foreach functie schrijven. Hiermee zat ik voor een erg lange tijd mee te worstellen aangezien ik niet begreep waarom een functie die ik erg vaak had gebruikt om usernames op te halen uit de server niet werkte op de id's. Ik heb eerst nog een tijdje met een klasgenoot gesproken en gekeken naar hoe ik de ID's uit de server kon halen. Maar toen we na anderhalf uur niet met een oplossing konden komen stapte ik naar Danny toe. Die gaf aan dat ik gebruik kon maken van een for-in loop om in de objecten te komen zodat ik bij de ID's kon. Met deze informatie ging ik naar de volgende week toe en moest ik kijken hoe ik deze informatie ging gebruiken om mijn doel te berijken.
 
-Competentie A. Oriënteren en begrijpen
-Welke producteisen heb je verwerkt in het prototype? 
-In welke onderwerpen (technisch/visual/interactie) heb je je deze week verdiept?
-Welke oplossingen kun je gebruiken in de product?
-Welke is het meest geschikt en waarom?
-Competentie B. Verbeelden en conceptualiseren
-Welke belangen van de eindgebruiker zijn verwerkt in het concept?
-Welke keuzes heb je gemaakt om het ontwerp zinvol voor en passend te maken bij de doelgroep?
-Competentie C. Prototypen en uitwerken
-Hoe heb je de gekozen oplossingen verwerkt in het prototype?
-Welke (team)afspraken en/of best-practices heb je daarbij gehanteerd?
-Wat heb je gedaan om de functionaliteit en gebruiksvriendelijkheid te optimaliseren?
-Competentie D. Evalueren
-Voldoet je prototype aan de randvoorwaarden die zijn gesteld?
-Hoe heb dit geëvalueerd (test, gebruikersonderzoek)?
-Welke verbeteringen zou je in een volgende iteratie van het ontwerpproces willen doorvoeren?
-Competentie E. samen ontwerpen
-Tijdens de feedbacksessie
-
-licht je jouw verslag toe aan je medestudenten (in jouw team) en de docent.
-Stel je jouw feedbackvragen. Bepaal welke feedback bruikbaar is en verwerk dit in het verslag.
-Geef je feedback aan je medestudenten. Geef constructieve feedback die bijdraagt aan het verbeteren van het eindproduct.
-Stel hulpvragen aan je teamleden. Bij welke aspecten van jouw rol heb je hulp nodig?
-
+<h2>week 8</h2>
 
