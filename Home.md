@@ -31,6 +31,10 @@ Requirements list
 
 Wireframes:
 
+<img width="844" alt="Screenshot 2024-04-07 at 21 35 18" src="https://github.com/Liamvanbart1/team1/assets/120381973/abd9fd2f-069f-4b37-9acf-719b65d43ea1">
+
+
+
 Taakverdeling:
 Sybren: inlog systeem
 Dylan: Sorteer en filter systeem
