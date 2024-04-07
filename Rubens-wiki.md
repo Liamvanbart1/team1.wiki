@@ -30,7 +30,8 @@ Ik ben ook begonnen aan het maken van de likes-page en de musea-page, De vormgev
 
 
 .like-box {
-    display: flex;
+  
+  display: flex;
     align-items: flex-start;
     /* Plaats de inhoud aan de bovenkant van de .like-box /
     color: #000;
@@ -54,7 +55,8 @@ Ik ben ook begonnen aan het maken van de likes-page en de musea-page, De vormgev
 }
 
 .smiley-likepage-image img {
-    position: absolute;
+  
+  position: absolute;
     right: 0.8em;
     margin-top: 1em;
     width: 1.7em;
