@@ -2,10 +2,12 @@
 Door persoonlijke omstandigheden ben ik de eerste 4 weken afwezig geweest, daardoor begint mijn wiki bij week 4. Mijn groepje had al een concept bedacht voor de app. Een app waarbij gebruikers zichzelf kunnen matchen met musea's. Dit gebeurt door dat gebruikers een beoordeling geven aan schilderijen (verdrietige smiley tot blauwe smiley). de musea's waar deze schilderijen hangen krijgen ook en beoordeling. Deze rating is het gemiddelde van de beoordelingen die de gebruiker heeft gegeven van de schilderijen die daar hangen.  
 
 Ik werk momenteel samen met Sem aan het maken van de schermen in Adobe XD. Sem was al begonnen met het maken van de schermen, en samen hebben we deze aangepast. We kijken eerst naar de navigatiebalk, bespreken wat hierin moet staan en hoe we dit het meest logisch kunnen positioneren. We kiezen ervoor om de balk te verplaatsen van bovenaan het scherm naar onderaan het scherm, zodat de gebruiker gemakkelijker kan navigeren omdat de knoppen dichterbij zijn. Ook vinden we dit logischer, omdat de meeste apps het op deze manier doen en dit bekend is bij de meeste gebruikers. De manier van het beoordelen hebben we ook aangepast naar smileys in plaats van duim iconen. 
+![schermen xd](https://github.com/Liamvanbart1/team1/assets/120382078/58d0178e-9b50-48dc-a3d0-f5ada0dc4d8e)
 
 We hebben ook aan het logo gewerkt, we hebben er voor gekozen om en pantheon icoon te gebruiken met daaronder de tekst "pantheon" in een Grieks font. Ook hebben we bepaald welke schermen er nodig waren met welke content daarin en deze vervolgens uitgewerkt in XD. 
 
 Mijn klasgenoten hebben me ook geholpen met het installeren en gebruiken van meerdere dingen die we nodig hadden zoals mongo db en npm om de website locaal te kunnen runnen. 
+
 
 <h2> Week 5 </h2> 
 Deze week zijn we begonnen met het schrijven van de code. Ik ben begonnen met het coderen van de homepage in html en css, dit heb ik gedaan met gebruik van veel flexboxen en classes. Ik ben begonnen door en image in het midden van de pagina te zetten met daaronder de rating smileys en daarboven en header met het logo. Helemaal onderaan de pagina heb ik de navbar toegevoegd, deze had ik al eerder gemaakt en kwam nu handig van pas. 
@@ -94,4 +96,4 @@ Om de p's in de div apart te stylen heb ik gebruik gemaakt van pseudoclasses zoa
 De musea page moest ook tekst boxen krijgen die praktisch het zelfde zijn als op de like page maar ik heb de namen van de classes moeten veranderen zodat ik deze wel apart kon stijlen van de likes page als dat later nog nodig blijkt te zijn. De content die op de paginas komt wordt ingevuld door de back-enders.
 
 <h2> Week 6 </h2> 
-https://cdn.discordapp.com/attachments/1102330651539157207/1226589970920374375/image.png?ex=662551ee&is=6612dcee&hm=b4f9d1f37ecce04a4a1aad0e109293a352063d94231a569a56696716588cb7f9&
+
