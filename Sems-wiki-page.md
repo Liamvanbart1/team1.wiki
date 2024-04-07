@@ -105,6 +105,7 @@ switch (rating) {
     }
 
 ```
+
 <br><br>
 Ik heb voor deze animatie gekozen, zodat de gebruiker nog een visuele feedback krijgt bij wat er gebeurt. Voor deze animatie kon de gebruiker niet zien dat hun mening van het schilderij is opgeslagen zonder naar de likes pagina te gaan. Door het toevoegen van deze animatie kan de gebruiker zien dat het systeem hun mening heeft ontvangen met het flitsen van de kleur van de corresponderende ratings knop.
 <br><br>
