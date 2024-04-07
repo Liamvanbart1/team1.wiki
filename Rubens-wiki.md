@@ -116,7 +116,7 @@ De musea page moest ook tekst boxen krijgen die praktisch het zelfde zijn als op
 
 In week 6 heb ik de de puntjes op de i gezet, ik heb voornamelijk de manier waarop ik de flexboxes had opgebouwd verandert naar en logischere indeling met behulp van de docent Berry. Ook heb ik met Dylan gekeken naar hoe hij het beste zijn back end kan implenteren met mijn vormgeving. 
 
-Ik had nog en probleem waarbij ik ruimte moest creeren tussen de navbar en de laatste div bij de likes en musea page. toen herrinderde ik mij dat Sanne van FED mij en trukje had geleerd om dit op te lossen. Ik had en div aangemaakt en deze de class empty space gegeven. Vervolgends heb ik deze class tussen de navbar en de div van de like box in de html gezet. In de css heb ik deze class en height gegeven van 6em. 
+Ik had nog en probleem waarbij ik ruimte moest creeren tussen de navbar en de laatste div bij de likes en musea page. toen herrinderde ik mij dat Sanne van FED mij en trukje had geleerd om dit op te lossen. Ik had en div aangemaakt en deze de class empty space gegeven. Vervolgends heb ik deze class tussen de navbar en de div van de like box in de html gezet. In de css heb ik deze class en height gegeven van 6em. Hierdoor onstond er en goede ruimte 
 
 ``` 
 <div class="empty-space"> 
