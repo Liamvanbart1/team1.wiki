@@ -25,6 +25,11 @@ Als laatst hebben we deze week gewerkt aan de iconen voor de navigatie en heb ik
 <h2>Week 5:</h2>
 Deze week ben ik begonnen met het coderen van de website. Ik heb eerst samen met Ruben aan onze Home-page gewerkt en ik heb geprobeerd om onze achtergrond uit Xd na te maken, maar dit is mij niet gelukt. Dit kwam omdat ik een soort spiraal vormig patroon heb gebruikt, en ik gewoon echt geen idee had hoe ik dit zou moeten maken. Ik heb nog aan chatGPT gevraagd of die het kon, maar die lukte het ook niet. We hebben hierdoor de website https://www.svgbackgrounds.com/set/free-svg-backgrounds-and-patterns/ gebruikt, waar we zelf een svg achtergrond kunnen maken en die ons de css code geeft om het in onze eigen code te stoppen. Ik heb dan ook redelijk wat tijd besteed om elk onderdeel van deze code te begrijpen. <br><br>
 Ik heb daarnaast ook nog gewerkt aan de login pagina, waar ik een andere svg achtergrond in heb gestopt om wat variatie in de website te stoppen en omdat ik onze huidige achtergrond te druk vond voor een login scherm. De login pagina zelf heb een beetje gefreestyled, omdat Ruben en ik compleet vergeten zijn om hier een design voor te maken. Ik heb ervoor gekozen om een welkom tekst op de pagina te zetten met simpele gebruikersnaam en wachtwoord velden.
+
+<img width="224" alt="Screenshot 2024-04-07 at 20 19 41" src="https://github.com/Liamvanbart1/team1/assets/120381973/f7cc4392-155c-4735-b976-817f3b9835e4">
+
+
+
 <br><br><br>
 
 <h2>Week 6:</h2>
