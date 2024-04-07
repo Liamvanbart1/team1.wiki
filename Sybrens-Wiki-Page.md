@@ -43,7 +43,45 @@ app.post('/register', validateRegistration, async (req, res) => {
 Dit was uiteindelijk het grootste wat ik deze week klaar heb gekregen. Uiteindelijk heb ik nog een tijdje aan het hashen gewerkt maar kreeg ik het niet voor elkaar om het werkend te krijgen. Ik heb wel nog progressie gemaakt en heb uiteindelijk een andere error message gekregen waarvan ik dacht dat het een verbetering was van de vorige. Hiermee kon ik wel met een goed gevoel de volgende week gehad aangezien ik goede progressie heb gemaakt met het voltooien van het login en registratie systeem.
 
 <h2>week 6</h2>
+In deze week heb ik eindelijk de hash code aan de praat gekregen. Het probleem waar ik in eerste instantie tegen aan liep was dat als je een wachtwoord invulde en die opstuurde naar de server dat ik dan de error kreeg: arts is not defined. Maar er was geen enkele keer arts te vinden in de code die ik had geschreven. uiteindelijk werkte de code nadat ik een message aan het eind van de code weg had gehaald die zou worden ingeladen zodra ik een gebruiker had toe gevoegd. Dit zag er zo uit:
+async function adduser(req, res) {
+  try {
+    await client.connect();
+    const username = req.body.username;
+    const password = req.body.password;
+    
+    const hashedPassword = await bcrypt.hash(password, saltRounds);
+    
+    await collection.insertOne({ username, password: hashedPassword });
+   
+   
+    res.send('Gebruiker toegevoegd');
+   
+    res.redirect('/');
+  } catch (error) {
+    console.error(error);
+    res.status(500).send('Er is een fout opgetreden bij het toevoegen van de gebruiker');
+  }
+}
+ Door uiteindelijk de res.send weg te halen werkte de code. Het werd me nooit helemaal duidelijk waarom de code daarna het begon met werken. Wat nog veel onduidelijker voor me was, was de foutmelding die ik kreeg. Die heeft er voor mijn gevoel een stuk langer ervoor gezorgd dat ik niet eerder een oplossing had kunnen vinden. gelukkig kon ik hierna eindelijk wel verder met het afmaken van het hashen. Dit was gelukkig nadat ik de foutmelding had opgelost niet het moeilijkste onderdeel en kon vrij snel gedaan worden. Hoe ik de code heb opgebouwd is zo:
+Eer heb ik een stukje code geschreven die een constante maakt van het hashen van het wachtwoord. Dit deed ik door gebruik te maken van bcrypt zijn ingebouwde functies. We laten er met saltrounds, 10 keer overheen gaan om volledig het wachtwoord te versleutelen. Dit stuur ik daarna in de collectie door aan te geven dat ze dit met het wachtwoord moeten doen die ik uit de body haal.
 
+      const hashedPassword = await bcrypt.hash(password, saltRounds);
+
+      // Save user data to the database
+      await collection.insertOne({ username, password: hashedPassword, email, phonenumber, images });
+
+Dit moest ik weer ophalen en vergelijken in het login formulier. Dit deed ik zo:
+      const hashedPassword = existingUser.password;
+      const isPasswordCorrect = await bcrypt.compareSync(password, hashedPassword);
+
+Hier zien we het stukje code die het wachtwoord voor ons vergelijkt met het gehashde wachtwoord die in de databank staat. Hier maar ik weer goed gebruik van bcrypt zijn ingewerkte functies.
+
+<h2>week 7</h2>
+In week 7 heb ik voornamelijk een tijdje gewerkt aan alle code die ik in de vorige code heb geschreven te checken en de anderen nog verder te helpen met hun onderdelen. Een aantal van de stappen die ik deze week heb gezet zijn: 
+<ul>
+<li>zorgen dat validatie ook werkte op het formulier waar je jouw gegevens kon veranderen.</li>
+</ul>
 
 
 Competentie A. Oriënteren en begrijpen
