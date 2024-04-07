@@ -2,7 +2,11 @@
 Door persoonlijke omstandigheden ben ik de eerste 4 weken afwezig geweest, daardoor begint mijn wiki bij week 4. Mijn groepje had al een concept bedacht voor de app. Een app waarbij gebruikers zichzelf kunnen matchen met musea's. Dit gebeurt door dat gebruikers een beoordeling geven aan schilderijen (verdrietige smiley tot blauwe smiley). de musea's waar deze schilderijen hangen krijgen ook en beoordeling. Deze rating is het gemiddelde van de beoordelingen die de gebruiker heeft gegeven van de schilderijen die daar hangen.  
 
 Ik werk momenteel samen met Sem aan het maken van de schermen in Adobe XD. Sem was al begonnen met het maken van de schermen, en samen hebben we deze aangepast. We kijken eerst naar de navigatiebalk, bespreken wat hierin moet staan en hoe we dit het meest logisch kunnen positioneren. We kiezen ervoor om de balk te verplaatsen van bovenaan het scherm naar onderaan het scherm, zodat de gebruiker gemakkelijker kan navigeren omdat de knoppen dichterbij zijn. Ook vinden we dit logischer, omdat de meeste apps het op deze manier doen en dit bekend is bij de meeste gebruikers. De manier van het beoordelen hebben we ook aangepast naar smileys in plaats van duim iconen. 
+
+
 ![schermen xd](https://github.com/Liamvanbart1/team1/assets/120382078/58d0178e-9b50-48dc-a3d0-f5ada0dc4d8e)
+
+![image-2](https://github.com/Liamvanbart1/team1/assets/120382078/b590b4f0-09a3-4a17-bbfd-c3acfc4de47b)
 
 We hebben ook aan het logo gewerkt, we hebben er voor gekozen om en pantheon icoon te gebruiken met daaronder de tekst "pantheon" in een Grieks font. Ook hebben we bepaald welke schermen er nodig waren met welke content daarin en deze vervolgens uitgewerkt in XD. 
 
