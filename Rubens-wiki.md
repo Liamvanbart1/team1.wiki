@@ -74,6 +74,8 @@ Ik ben ook begonnen aan het maken van de likes-page en de musea-page, De vormgev
 
 Om de p's in de div apart te stylen heb ik gebruik gemaakt van pseudoclasses zoals :first-child en :last-of-type. De achtergrond van de like-box div heb ik en border radius gegeven en en witte achtergrond gegeven, op deze manier ontstonden er mooie tekst vakken met afbeelding beschrijving en rating.
 
+
+```
 .text-content p:first-of-type {
     font-weight: 600;
 
@@ -82,7 +84,8 @@ Om de p's in de div apart te stylen heb ik gebruik gemaakt van pseudoclasses zoa
 
 .text-content p:last-of-type {
     font-style: italic;
-}' 
+}
+```
  
 
 De musea page moest ook tekst boxen krijgen die praktisch het zelfde zijn als op de like page maar ik heb de namen van de classes moeten veranderen zodat ik deze wel apart kon stijlen van de likes page als dat later nog nodig blijkt te zijn. De content die op de paginas komt wordt ingevuld door de back-enders.
