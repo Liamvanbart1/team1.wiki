@@ -4,9 +4,7 @@ Ook kwam er bij het idee generatie als uit dat we meer wilde dan alleen een like
 
 <img width="324" alt="Screenshot 2024-04-07 at 20 10 27" src="https://github.com/Liamvanbart1/team1/assets/120381973/b9460c86-2271-47dd-b003-4b3403dd5c90">
 <img width="234" alt="Screenshot 2024-04-07 at 20 11 41" src="https://github.com/Liamvanbart1/team1/assets/120381973/1f1b9caf-8790-4dc4-a3d0-a859276acb58">
-<img width="595" alt="Screenshot 2024-04-07 at 20 15 05" src="https://github.com/Liamvanbart1/team1/assets/120381973/9e32b76f-0cb1-4d34-b752-57362e75e952">
-<img width="584" alt="Screenshot 2024-04-07 at 20 15 26" src="https://github.com/Liamvanbart1/team1/assets/120381973/373fb3ec-0425-4569-862b-9e4e1db58432">
-<img width="187" alt="Screenshot 2024-04-07 at 20 17 09" src="https://github.com/Liamvanbart1/team1/assets/120381973/4fe748f5-203b-4d90-9408-8a9307f9d63f">
+
 
 
 
@@ -20,6 +18,9 @@ Als laatst hebben we deze week gewerkt aan de iconen voor de navigatie en heb ik
 
 <img width="488" alt="Screenshot 2024-04-07 at 20 13 24" src="https://github.com/Liamvanbart1/team1/assets/120381973/e2bad851-806d-4729-820b-d02ca92348a9">
 <img width="198" alt="Screenshot 2024-04-07 at 20 12 58" src="https://github.com/Liamvanbart1/team1/assets/120381973/1da97cf2-e52a-4574-ac5d-43fb2f729185">
+<img width="595" alt="Screenshot 2024-04-07 at 20 15 05" src="https://github.com/Liamvanbart1/team1/assets/120381973/9e32b76f-0cb1-4d34-b752-57362e75e952">
+<img width="584" alt="Screenshot 2024-04-07 at 20 15 26" src="https://github.com/Liamvanbart1/team1/assets/120381973/373fb3ec-0425-4569-862b-9e4e1db58432">
+<img width="187" alt="Screenshot 2024-04-07 at 20 17 09" src="https://github.com/Liamvanbart1/team1/assets/120381973/4fe748f5-203b-4d90-9408-8a9307f9d63f">
 
 
 <br><br><br>
