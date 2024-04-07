@@ -134,7 +134,8 @@ Ik heb ook bij de homepage een aanpassing gemaakt waarbij de beschrijving niet m
 De reden voor deze verandering was voornamelijk omdat bij sommige schilderijen de beschrijving de tekst slecht leesbaar werd.
 
 <h2> week 7 </H2> 
-Deze week heb ik veel gekeken naar bestaande paginas die ik al gemaakt had en hoe ik deze kan optimalizeren en mooier kan maken. Ik heb er bijvoorbeeld voor gekozen om de witruimte tussen de afbeeldingen en de tekst boxen te veranderen naar dat de afbeelding rechts onder en boven 90 graden terwijl ze links boven en onder de zelfde border radius hebben als de tekstbox. Dit ziet er visueel en stuk beter uit. Ook heb ik de witruimtes tussen de p's nog en keer aangepast zodat deze er geod uitzien ongeacht hoeveel tekst er in de tesktbox staat. Dit heb ik gedaan door op de .text-box een flex-direction:column; en justify-content:space-between;. Eerst lukte mij en berry het niet in de les maar later ben ik zelf nog uitgekomen, de oplossing was en stuk simpeler dan verwacht
+Deze week heb ik veel gekeken naar bestaande paginas die ik al gemaakt had en hoe ik deze kan optimalizeren en mooier kan maken. Ik heb er bijvoorbeeld voor gekozen om de witruimte tussen de afbeeldingen en de tekst boxen te veranderen naar dat de afbeelding rechts onder en boven 90 graden terwijl ze links boven en onder de zelfde border radius hebben als de tekstbox. Dit ziet er visueel en stuk beter uit. Ook heb ik de witruimtes tussen de p's nog en keer aangepast zodat deze er geod uitzien ongeacht hoeveel tekst er in de tesktbox staat. Dit heb ik gedaan door op de .text-box een flex-direction:column; en justify-content:space-between;. Eerst lukte mij en berry het niet in de les maar later ben ik zelf nog uitgekomen, de oplossing was en stuk simpeler dan verwacht. 
+
 
 
 ```
@@ -151,6 +152,8 @@ Deze week heb ik veel gekeken naar bestaande paginas die ik al gemaakt had en ho
         </div>
 
  
+![img9 ](https://github.com/Liamvanbart1/team1/assets/120382078/40ddef68-9e56-430b-ac72-80f99ee171d5)
+
 .like-box {
     display: flex;
     align-items: flex-start;
