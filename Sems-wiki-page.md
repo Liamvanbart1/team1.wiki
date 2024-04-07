@@ -86,8 +86,8 @@ Ik heb voor deze animatie gekozen, zodat de gebruiker nog een visuele feedback k
 <br><br>
 Ik heb hierna nog een extra set aan afbeeldingen op formaat gemaakt, zoals ik ook al in week 7 heb gedaan. Dit kwam omdat sommige musea wat weinig kunstwerken had, waardoor de rating voor die musea soms wat lang zouden duren voordat ze zouden updaten. Ik heb ook de fotos van de musea zelf op formaat gemaakt, omdat deze tot nu toe nog gebruik maakte van placeholders. Ook heb het logo naar een goede svg geüpdate. De tekst in de svg was nog steeds een font, waardoor het logo bij mensen zonder het font er nog raar uit zag. Ik heb dus de letters omgezet naar vormen zodat iedereen het logo ziet zoals bedoeld is.<br><br>
 
-<img width="391" alt="Screenshot 2024-04-07 at 21 27 59" src="https://github.com/Liamvanbart1/team1/assets/120381973/0be12c0e-efd6-4fb4-9860-1ec6373581ec">
-<img width="391" alt="Screenshot 2024-04-07 at 21 27 59" src="https://github.com/Liamvanbart1/team1/assets/120381973/19f733d3-7942-4ae2-9923-60652693fb10">
+<img width="224" alt="Screenshot 2024-04-07 at 21 27 59" src="https://github.com/Liamvanbart1/team1/assets/120381973/0be12c0e-efd6-4fb4-9860-1ec6373581ec">
+<img width="224" alt="Screenshot 2024-04-07 at 21 27 59" src="https://github.com/Liamvanbart1/team1/assets/120381973/19f733d3-7942-4ae2-9923-60652693fb10">
 
 
 
