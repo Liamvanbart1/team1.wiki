@@ -82,8 +82,8 @@ Ik ben daarna gaan werken aan het account aanpassen stukje van de account pagina
 <br><br>
 Ik heb ook gewerkt aan het maken van de like animaties voor het homescherm. Ik had geen idee hoe ik dit moest doen, dus ik heb online gekeken naar inspiratie. Ik vond toen een git repository met de code voor een animatie die heel erg veel leek op tinders swipe animatie. Niet wetende hoe ik dit zou implementeren met onze webpagina heb ik deze code aan ChatGPT gegeven en gevraagd of die het voor me zou kunnen toepassen, wat niet het geval was. Ik kwam toen op het idee om een kleur op de achtergrond te doen op basis van elke knop. Rood voor de meest linkse knop tot groen voor de meest rechter. <br>Dit deed ik door elke knop een data-rating te geven, en die ratings te linken aan een css class met de kleuren die ik wilde. Ik heb daarna met een switch case de classes en de ratings gelinkt, zodat de juiste kleuren worden weer gegeven bij de juiste knoppen. Ik zag hier ook dat een delay in de javascript zetten om de animatie langer te laten duren niet hielp, omdat het volgende element uit onze database te snel werd ingeladen. Ik heb toen even met Syb gezeten, die een delay toevoegde in de back-end code van 360ms, waarvan hij zei dat dat de standaard was voor de meeste animaties. Dit zorgde ervoor dat de animatie soepel afspeelde na nog wat kleine aanpassinkjes.
 <br><br>
-```
 
+```
 switch (rating) {
       case 'super-dislike':
         body.classList.add('super-dislike-flash', 'rating-flash');
@@ -103,7 +103,6 @@ switch (rating) {
       default:
         break;
     }
-
 ```
 
 <br><br>
