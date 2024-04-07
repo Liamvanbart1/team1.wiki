@@ -70,7 +70,9 @@ Height: 6em;
 ```
 Ik heb ook bij de homepage een aanpassing gemaakt waarbij de beschrijving niet meer in de foto te zien was maar in een tekstvak er onder. Dit heb ik gedaan door en div te maken die heet artwork-discription binnen in de parent artwork-container, hiervoor heb ik nieuwe css gemaakt zodat de afbeelding en text netjes eruit ziet: 
 
-``` <div class="artwork-container">
+``` 
+
+<div class="artwork-container">
             <% const randomArtworkIndex = Math.floor(Math.random() * artwork.arts.length); %>
             <!-- Hier de afbeelding van het kunstwerk, indien beschikbaar -->
             <img src="/uploads/<%= artwork.arts[randomArtworkIndex]._id %>.jpg" alt="<%= artwork.arts[randomArtworkIndex].kunstwerk %>">
