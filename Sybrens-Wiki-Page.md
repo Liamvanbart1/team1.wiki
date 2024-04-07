@@ -24,6 +24,7 @@ Deze week ging ik aan de slag met hashen en met validations. Dit was ondanks dat
 
 Dit heb ik gedaan door boven in een constante aan te maken met een aantal errors die op zouden kunnen komen en de messages die gestuurd moesten worden. 
 De constante zagen er zo uit:
+
 const validateRegistration = [
   body('username').notEmpty().withMessage('Username is required'),
   body('email').isEmail().withMessage('Invalid email'),
@@ -32,6 +33,7 @@ const validateRegistration = [
 ];
 
 Hier haal ik eerst uit het formulier in de body en geef aan wanneer ik mijn fout message wil sturen en wat er dan gestuurd moet worden. Hierna geef ik aan in mijn post naar registratie dat ik de validatie berichten mee gegeven. Nu bouw ik een if statement om aan te geven dat als er iets fout gaat dat er een validatie message word gestuur.
+
 app.post('/register', validateRegistration, async (req, res) => {
   // Validate form data
   const errors = validationResult(req);
@@ -81,8 +83,12 @@ Hier zien we het stukje code die het wachtwoord voor ons vergelijkt met het geha
 In week 7 heb ik voornamelijk een tijdje gewerkt aan alle code die ik in de vorige code heb geschreven te checken en de anderen nog verder te helpen met hun onderdelen. Een aantal van de stappen die ik deze week heb gezet zijn: 
 <ul>
 <li>zorgen dat validatie ook werkte op het formulier waar je jouw gegevens kon veranderen.</li>
+<li>zorgen dat het gehashde ww gecheked kan worden zodat het daarna veranderd kan worden</li>
+<li>Een begin maken aan een extra sectie in het registratie formulier waar je alvast een preference kan geven aan de kunstwerken die je mooi vind</li> 
 </ul>
 
+In deze week heb ik dus voornamelijk samen met de andere teamgenoten gekeken naar de stukken waar onze stukken overlapte. Hier zorgde we ervoor dat we elkaars delen snapte en konden gebruiken. Dit was een leuk stuk samenwerking waar we gezamelijk aan onderdelen konden werken. Een perfect voorbeeld hiervan is hoe ik de hash code begreep en Liam de sesions goed begreep en we samen konden kijken naar hoe we data konden veranderen. Hierin konden we bijde onze expertises waar we afgelopen weken aan hebben gewerkt in een stoppen. 
+Nadat we hier aan hadden gewerkt ging ik door naar plaatjes in het tweede onderdeel plakken van het registratie formulier. Dit bleek alleen een stuk moeilijker te zijn dan ik had verwacht. Onze database was namelijk op zo een manier opgebouwd dat alle kunstwerken en plaatjes binnen in een aray zaten die in een object zat. Hierdoor kon je niet simnpelweg een foreach functie schrijven. Hiermee zat ik voor een erg lange tijd mee te worstellen aangezien ik niet begreep waarom een functie die ik erg vaak had gebruikt om usernames op te halen uit de server niet werkte op de id's. Ik heb eerst nog een tijdje met een klasgenoot gesproken en gekeken naar hoe ik de ID's uit de server kon halen. Maar toen we na anderhalf uur niet met een oplossing konden komen stapte ik naar Danny toe. Die gaf aan dat ik gebruik kon maken van een for-in loop om in de objecten te komen zodat ik bij de ID's kon. 
 
 Competentie A. Oriënteren en begrijpen
 Welke producteisen heb je verwerkt in het prototype? 
