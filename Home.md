@@ -43,7 +43,7 @@ Sem: De vormgeving
 
 De afspraken die we hebben gemaakt over onze javascript, html en css.
 - We hebben besloten om direct samen te gaan werken in een vast bestand.
-- We maken Sybren verantwoordelijk voor het pullen en mergen van code.
+- We maken Sybren en Liam verantwoordelijk voor het pullen en mergen van code.
 - 
 
 
@@ -52,11 +52,3 @@ Font: Montserrat
 
 <img width="506" alt="Screenshot 2024-04-07 at 21 49 24" src="https://github.com/Liamvanbart1/team1/assets/120381973/f1b74380-e758-4a2c-94db-17ae12394d9b">
 
-
-Dit moet in de Wiki
-
-Features 
-Style Guide
-Wireframe 
-Per persoon competenties en leerdoelen ( per week invullen per persoon )
-Week 5 (vrijdag 15 maart) Terugwerkend vanaf week 3
