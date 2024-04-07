@@ -186,3 +186,8 @@ Ik heb ook bij de homepage een aanpassing gemaakt waarbij de beschrijving niet m
 
 ``` 
 ![image 6](https://github.com/Liamvanbart1/team1/assets/120382078/d9b640b5-9361-4204-b503-3e9a07441d21)
+
+De reden voor deze verandering was voornamelijk omdat bij sommige schilderijen de beschrijving de tekst slecht leesbaar werd.
+
+<h2> week 7 </H2> 
+Deze week heb ik veel gekeken naar bestaande paginas die ik al gemaakt had en hoe ik deze kan optimalizeren en mooier kan maken. Ik heb er bijvoorbeeld voor gekozen om de witruimte tussen de afbeeldingen en de tekst boxen te veranderen naar dat de afbeelding rechts onder en boven 90 graden terwijl ze links boven en onder de zelfde border radius hebben als de tekstbox. Dit ziet er visueel en stuk beter uit. Ook heb ik de witruimtes tussen de p's nog en keer aangepast zodat deze er geod uitzien ongeacht hoeveel tekst er in de tesktbox staat. 
