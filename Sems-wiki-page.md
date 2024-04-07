@@ -4,6 +4,8 @@ Ook kwam er bij het idee generatie als uit dat we meer wilde dan alleen een like
 
 <img width="324" alt="Screenshot 2024-04-07 at 20 10 27" src="https://github.com/Liamvanbart1/team1/assets/120381973/b9460c86-2271-47dd-b003-4b3403dd5c90">
 
+<img width="234" alt="Screenshot 2024-04-07 at 20 11 41" src="https://github.com/Liamvanbart1/team1/assets/120381973/1f1b9caf-8790-4dc4-a3d0-a859276acb58">
+
 
 <br><br><br>
 
