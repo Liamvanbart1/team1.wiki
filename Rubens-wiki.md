@@ -10,7 +10,7 @@ Ik werk momenteel samen met Sem aan het maken van de schermen in Adobe XD. Sem w
 ![image-2](https://github.com/Liamvanbart1/team1/assets/120382078/b590b4f0-09a3-4a17-bbfd-c3acfc4de47b)
 
 
-We hebben ook aan het logo gewerkt, we hebben er voor gekozen om en pantheon icoon te gebruiken met daaronder de tekst "pantheon" in een Grieks font. Ook hebben we bepaald welke schermen er nodig waren met welke content daarin en deze vervolgens uitgewerkt in XD. 
+We hebben ook aan het logo gewerkt, we hebben er voor gekozen om en pantheon icoon te gebruiken met daaronder de tekst "pantheon" in een Grieks font. Verder hebben we gekeken naar welk kleur palet goed past bij onze app. Uiteindelijk hebben we voor bordeaux rood gekozen Ook hebben we bepaald welke schermen er nodig waren met welke content daarin en deze vervolgens uitgewerkt in XD. 
 
 Mijn klasgenoten hebben me ook geholpen met het installeren en gebruiken van meerdere dingen die we nodig hadden zoals mongo db en npm om de website locaal te kunnen runnen. 
 
