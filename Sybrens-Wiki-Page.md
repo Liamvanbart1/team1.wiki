@@ -4,7 +4,7 @@ Dit is de wikki van Sybren Loos van groep 1 voor project tech, blok 3. In deze w
 
 Dus nu zonder enkel extra getreusel, de rest van mijn weken:
 
-<h2>Week 3,<h2>
+<h2>Week 3,</h2>
 deze week zat voornamelijk vol met een hele hoop experimenteren en instaleren van de belangrijke programma's die we later nodig zouden hebben. We starten alles af door eerst node.js te installeren en gelijk daarbij een aantal andere packages er bij te gooien, zoals nodemon, node en express. Dit ging toen nog in onze eigen github repository en niet in die van het team. Het was gelukkig erg simpel om uit te zoeken hoe dit moest aangezien er een goede guide in de github stond. Toen dit klaar was gingen we oefennen met een API die Ivo voor ons had gemaakt. Hier kregen we de eerste keer te maken met iets fetchen en een route aanmaken. Dit zouden later de bouwblokken worden waar we de rest van de site op konden bouwen. Dit konden we voor onszelf visueel maken door middel van postman. In deze week heb ik voornamelijk de opdrachten gevolgd die we kregen, zonder veel af te wijken van de standaarden die de leraren lieten zien. 
 
 We hoefde hierbij ook nog niet heel zwaar na te denken over hoe we alles zo geruiksvriendelijk mogelijk konden maken aangezien we nog niet bezig waren met onderdelen waar gebruiker ooit in aanraking mee zouden komen. Wat we wel deden om onze eigen werkwijze zo efficient mogelijk te. Dit deden we door bijvoorbeeld in onze package nodemon server.js gelijk te stellen aan dev. Hiermee konden we makkelijk de server starten en herstarte die bij elke safe die we maakte. en stelde we een manier van werken en structuur vast die we met zijn allen konden volgen. een voorbeeld van de regel die we hadden ingesteld was om alle constanten van de packages bovenaan te zetten zodat we daar een lijst hadden van alle packages die gebruikt werden en de andere constanten zetten we onder de middleware. Ook zouden we voornamelijk constanten gebruiken en weinig/geen lets. Hiermee konden we met zijn alle makkelijk aan het werk gaan en goed mergen zonder dat er te grote problemen zouden ontstaan.
@@ -41,6 +41,9 @@ app.post('/register', validateRegistration, async (req, res) => {
   }
 
 Dit was uiteindelijk het grootste wat ik deze week klaar heb gekregen. Uiteindelijk heb ik nog een tijdje aan het hashen gewerkt maar kreeg ik het niet voor elkaar om het werkend te krijgen. Ik heb wel nog progressie gemaakt en heb uiteindelijk een andere error message gekregen waarvan ik dacht dat het een verbetering was van de vorige. Hiermee kon ik wel met een goed gevoel de volgende week gehad aangezien ik goede progressie heb gemaakt met het voltooien van het login en registratie systeem.
+
+<h2>week 6</h2>
+
 
 
 Competentie A. Oriënteren en begrijpen
