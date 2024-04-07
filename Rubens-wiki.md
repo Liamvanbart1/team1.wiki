@@ -205,3 +205,21 @@ Deze week heb ik veel gekeken naar bestaande paginas die ik al gemaakt had en ho
 }
 
 ```
+
+Verder heb ik nog en hoop kleine details aangepast tot dat ik compleet tevreden was met de vormgeving van de paginas.
+
+<h2> Week 8 <h2> 
+Deze week ben ik begonnen aan het afmaken van de create account page, hierbij was het te bedoeling dat de gebruiker 2 fotos selecteerd nadat hij ze gegevens heeft ingevuld zodat het zijn account al een basis van informatie heeft voor de backend. De fotos moesten onder elkaar afgebeeld worden met 2 naast elkaar. Ook moesten deze fotos pas te zien zijn wanneer de gebruiker op next step heeft gedrukt. Ik heb er voor gekozen om de gebruik te maken van hoe de html pagina was ingedeeld, dit was namelijk met 2 ID's: #firstPartForm en #secondPartForm. Bij #secondPartForm is zijn de afbeeldingen te zien die de gebruiker moet kiezen. Ik heb dus een link gemaakt die om en knop heen zit zodat de hele knop gedrukt kan worden. Vervolgends heb ik deze knop gelinkt aan het tweede gedeelde van de form (#secondPartForm) waar de gebruiker 2 fotos kan kiezen. Ik heb ook een div genaamt:"viewport" toegevoegd die om de #firsPartForm hebben gedaan en in de css gezecht .viewport { height:100vh;}. Dit zorgt ervoor dat ongeacht je resolutie alleen het gedeelde in de div wordt laten zien. Voor dat de gebruiker op "next step" drukt is de #secondPartForm niet te zien. Ik heb ook in de css: html{ scroll-behaviour:smooth; }  gezet zodat hij soepel naar beneden scrollt in plaats van naar beneden schiet. 
+
+```
+<a href="#secondPartForm">
+         <button class="indexButton" id="showSecondPartButton" type="button">
+          Next Step
+         </button>
+/a>
+
+.viewport {
+height: 100vh; 
+}
+
+```
