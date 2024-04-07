@@ -12,4 +12,77 @@ Deze week zijn we begonnen met het schrijven van de code. Ik ben begonnen met he
 
 We hebben ook goed nagedacht over de achtergrond, het was erg lastig om en mooie achtergrond zelf te coderen dus hebben via de website: https://www.svgbackgrounds.com/set/free-svg-backgrounds-and-patterns/ en erg mooie pasende achtegrond gevonden die makkelijk te implementeren was in onze website. We hebben nog met onze docent gebrobeert om deze svg zelf om te schrijven naar onze eigen code maar daar kwamen we niet uit.
 
-Ik ben ook begonnen aan het maken van de likes-page en de musea-page, De vormgeving voor deze twee paginas is bijna het zelfde. Boven aan de pagina's is een searchbar met sorteer opties te zien. Ik heb de vormgeving hiervoor gemaakt met door research te doen op plekken zoals codepen en w3schools en daaruit de juiste informatie te gebruiken om de searchbar te maken. De main content op de likes page zijn de schilderijen met tekst er naast en de gegeven rating. Dit heb ik gedaan door 
+Ik ben ook begonnen aan het maken van de likes-page en de musea-page, De vormgeving voor deze twee paginas is bijna het zelfde. Boven aan de pagina's is een searchbar met sorteer opties te zien. Ik heb de vormgeving hiervoor gemaakt met door research te doen op plekken zoals codepen en w3schools en daaruit de juiste informatie te gebruiken om de searchbar te maken. De main content op de likes page zijn de schilderijen met tekst er naast en de gegeven rating. Dit heb ik gedaan door en div te maken die like-box heet, dit is de container met de div's text-content en smiley-likepage-image. Dit heb ik met display flex en align-items:flex-start; naast elkaar laten staan zodat de afbeelding links komt te staan met de tekst in het midden en rechts de smiley:
+
+<div class="like-box">
+            <img src="/uploads/<%= artwork._id %>.jpg" alt="<%= artwork.kunstwerk %>">
+            <div class="text-content">
+                <p><%= artwork.kunstwerk %></p>
+                <p><%= artwork.museum %> - <%= artwork.locatie %></p>
+                <p><%= artwork.artiest %> <%= artwork.jaartal %></p>
+            </div>
+            <div class="smiley-likepage-image">
+                <img src="./svg/smiley<%= artwork.beoordeling %>.svg" alt="Smiley Score <%= artwork.beoordeling %>">
+            </div> 
+        </div>
+
+
+.like-box {
+    display: flex;
+    align-items: flex-start;
+    /* Plaats de inhoud aan de bovenkant van de .like-box /
+    color: #000;
+    background-color: #fff;
+    border-radius: 1em;
+    margin: 1em;
+    overflow: hidden;
+    height: 8em;
+    / Verberg eventuele overflow om te voorkomen dat de .like-box de pagina uitrekt /
+}
+
+.like-box img {
+
+    width: 5em;
+    height: 100%;
+    / Neem de volledige hoogte van de .like-box in /
+    border-radius: 1em 0em 0em 1em;
+    margin-right: 10px;
+    object-fit: cover;
+    / Behoudt de aspect ratio en vult de afbeelding in de beschikbare ruimte /
+}
+
+.smiley-likepage-image img {
+    position: absolute;
+    right: 0.8em;
+    margin-top: 1em;
+    width: 1.7em;
+    height: 1.7em;
+}
+
+.text-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1em 0em 0.5em 0em;
+    / Verwijder de padding om te voorkomen dat de tekstvak de achtergrond van de .like-box overschrijdt */
+    margin: 0;
+    height: 6em;
+    width: 13em;
+}
+
+Om de p's in de div apart te stylen heb ik gebruik gemaakt van pseudoclasses zoals :first-child en :last-of-type. De achtergrond van de like-box div heb ik en border radius gegeven en en witte achtergrond gegeven, op deze manier ontstonden er mooie tekst vakken met afbeelding beschrijving en rating.
+
+.text-content p:first-of-type {
+    font-weight: 600;
+
+}
+
+
+.text-content p:last-of-type {
+    font-style: italic;
+}
+ 
+
+De musea page moest ook tekst boxen krijgen die praktisch het zelfde zijn als op de like page maar ik heb de namen van de classes moeten veranderen zodat ik deze wel apart kon stijlen van de likes page als dat later nog nodig blijkt te zijn. De content die op de paginas komt wordt ingevuld door de back-enders.
+
+<h2> Week 6 </h2> 
