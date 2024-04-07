@@ -69,7 +69,8 @@ Ik ben ook begonnen aan het maken van de likes-page en de musea-page, De vormgev
     margin: 0;
     height: 6em;
     width: 13em;
-}```
+}
+```
 
 Om de p's in de div apart te stylen heb ik gebruik gemaakt van pseudoclasses zoals :first-child en :last-of-type. De achtergrond van de like-box div heb ik en border radius gegeven en en witte achtergrond gegeven, op deze manier ontstonden er mooie tekst vakken met afbeelding beschrijving en rating.
 
