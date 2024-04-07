@@ -223,3 +223,55 @@ height: 100vh;
 }
 
 ```
+
+Ik heb ook nog er voor gezorgd dat de smileys niet bewegen ongeacht de groote van de beschrijving. Soms verplaatsen deze als de tekst in de beschrijving te lang zijn. Ik heb dit opgelost door position:fixed te zitten op de div met en z-index van 9999. Hierdoor sweeft deze boven alle andere content en kan hij dus niet verplaatst worden. 
+
+```
+.rating-form {
+    position: fixed; 
+    bottom: 8.5em; 
+    left: 0;
+    width: 100%; 
+    display: flex;
+    justify-content: center;
+    z-index: 9999; 
+}
+
+.rating-smiley {
+    width: 4em;
+    height: auto;
+    cursor: pointer;
+    padding: 0.8em;
+}
+
+button {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    border: none;
+    background: none;
+    padding: 0;
+    margin: 0;
+    display: inline-block;
+}
+
+<form action="/home" method="post" class="rating-form">
+            <input type="hidden" id="artworkId" name="artworkId" value="<%= artwork.arts[randomArtworkIndex].kunstwerk %>"> <!-- Verborgen veld om het ID van het huidige kunstwerk door te geven -->
+            <button type="submit" data-rating="super-dislike" name="rating" value="-2"> 
+                <img class="rating-smiley" src="svg/smiley-2.svg" alt="Boos">
+            </button>
+            <button type="submit" data-rating="dislike" name="rating" value="-1">
+                <img class="rating-smiley" src="svg/smiley-1.svg" alt="Verdrietig">
+            </button>
+            <button type="submit" data-rating="neutral" name="rating" value="0">
+                <img class="rating-smiley" src="svg/smiley0.svg" alt="Neutraal">
+            </button>
+            <button type="submit" data-rating="like" name="rating" value="1">
+                <img class="rating-smiley" src="svg/smiley1.svg" alt="Blij">
+            </button>
+            <button type="submit" data-rating="super-like" name="rating" value="2">
+                <img class="rating-smiley" src="svg/smiley2.svg" alt="Heel Blij">
+            </button>
+        </form>
+
+```
