@@ -114,3 +114,5 @@ De musea page moest ook tekst boxen krijgen die praktisch het zelfde zijn als op
 
 <h2> Week 6 </h2> 
 
+In week 6 heb ik de de puntjes op de i gezet, ik heb voornamelijk de manier waarop ik de flexboxes had opgebouwd verandert naar en logischere indeling met behulp van de docent Berry
+
