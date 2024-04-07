@@ -94,4 +94,4 @@ Om de p's in de div apart te stylen heb ik gebruik gemaakt van pseudoclasses zoa
 De musea page moest ook tekst boxen krijgen die praktisch het zelfde zijn als op de like page maar ik heb de namen van de classes moeten veranderen zodat ik deze wel apart kon stijlen van de likes page als dat later nog nodig blijkt te zijn. De content die op de paginas komt wordt ingevuld door de back-enders.
 
 <h2> Week 6 </h2> 
-
+https://cdn.discordapp.com/attachments/1102330651539157207/1226589970920374375/image.png?ex=662551ee&is=6612dcee&hm=b4f9d1f37ecce04a4a1aad0e109293a352063d94231a569a56696716588cb7f9&
