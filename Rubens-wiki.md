@@ -110,5 +110,7 @@ Dit is hoe de Teskt box met afbeeldingen er uiteindelijk uit is komen te zien:
 
 De musea page moest ook tekst boxen krijgen die praktisch het zelfde zijn als op de like page maar ik heb de namen van de classes moeten veranderen zodat ik deze wel apart kon stijlen van de likes page als dat later nog nodig blijkt te zijn. De content die op de paginas komt wordt ingevuld door de back-enders.
 
+![image 5](https://github.com/Liamvanbart1/team1/assets/120382078/2463db63-35bf-4021-8cf3-66c1335a8a6e)
+
 <h2> Week 6 </h2> 
 
