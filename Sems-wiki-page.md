@@ -3,9 +3,11 @@ Deze week heb ik veel tijd besteed aan het bedenken van een algemene stijl en ge
 Ook kwam er bij het idee generatie als uit dat we meer wilde dan alleen een like en dislike knop, dus ben heb ik gekozen voor 5 knoppen voor ons beoordelingssysteem, namelijk een super-like, like, dislike, super-dislike en een skip knop. Ik heb ook een kleurenpallet gevonden op het internet met wat bruin/beige tinten, wat we deed denken aan het type stenen bij het pantheon.<br>
 
 <img width="324" alt="Screenshot 2024-04-07 at 20 10 27" src="https://github.com/Liamvanbart1/team1/assets/120381973/b9460c86-2271-47dd-b003-4b3403dd5c90">
-
 <img width="234" alt="Screenshot 2024-04-07 at 20 11 41" src="https://github.com/Liamvanbart1/team1/assets/120381973/1f1b9caf-8790-4dc4-a3d0-a859276acb58">
-![Screenshot 2024-03-01 at 14 38 39](https://github.com/Liamvanbart1/team1/assets/120381973/921fb03a-4b5d-4cd2-a134-db3d1e47107b)
+<img width="595" alt="Screenshot 2024-04-07 at 20 15 05" src="https://github.com/Liamvanbart1/team1/assets/120381973/9e32b76f-0cb1-4d34-b752-57362e75e952">
+<img width="584" alt="Screenshot 2024-04-07 at 20 15 26" src="https://github.com/Liamvanbart1/team1/assets/120381973/373fb3ec-0425-4569-862b-9e4e1db58432">
+<img width="187" alt="Screenshot 2024-04-07 at 20 17 09" src="https://github.com/Liamvanbart1/team1/assets/120381973/4fe748f5-203b-4d90-9408-8a9307f9d63f">
+
 
 
 <br><br><br>
