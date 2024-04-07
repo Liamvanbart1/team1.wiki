@@ -20,4 +20,5 @@ Deze week zijn we voor het eerst begonnen met het verdelen van ons werk mijn taa
 De competenties die deze week naar voren zijn gekomen: 
 
 # Week 5
+Deze week ben ik begonnen met het maken van mijn functie namelijk het registeren van een gebruiker zodat deze later weer kan inloggen. Het aanmaken van een gebruiker moet via een .post formulier waarin de gebruiker zijn gegevens invoert dit verliep redelijk alleen had ik wel moeite met het gebruiken van ejs code om de informatie op te halen. Wanneer de gebruiker iets invoerde liep ik vaak tegen de fout aan dat ik de gegevens niet goed met de post meestuurde, uiteindelijk is het gelukt door de route goed te maken en dus de gegevens mee te sturen die de server-code nodig heeft. Wanneer er een gebruiker aangemaakt wordt doe je dit met een functie die gebruik maakt van insertOne `await collection.insertOne({ username, password: hashedPassword, email, phonenumber, images });`. Deze code heb ik gevonden in de crud operations van MongoDB. 
 
