@@ -49,7 +49,8 @@ De afspraken die we hebben gemaakt over onze javascript, html en css.
 
 Style Guide:<br>
 Font: Montserrat
-Font-sizes: 0.9em, 2em
+Font-sizes: 0.9em, 1.5em, 2em
+Icon-sizes: 40x40, 75x75
 
 <img width="506" alt="Screenshot 2024-04-07 at 21 49 24" src="https://github.com/Liamvanbart1/team1/assets/120381973/f1b74380-e758-4a2c-94db-17ae12394d9b">
 
