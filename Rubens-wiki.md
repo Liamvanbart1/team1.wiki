@@ -185,4 +185,4 @@ Ik heb ook bij de homepage een aanpassing gemaakt waarbij de beschrijving niet m
 }
 
 ``` 
-![image 5](https://github.com/Liamvanbart1/team1/assets/120382078/5134b2bf-5982-4123-aa5c-f65514a890a5)
+![image 6](https://github.com/Liamvanbart1/team1/assets/120382078/d9b640b5-9361-4204-b503-3e9a07441d21)
