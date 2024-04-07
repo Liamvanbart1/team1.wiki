@@ -49,8 +49,7 @@ Als laatst heb ik op vrijdag nog even met Syb gezeten aan een overzicht van wat 
 
 <img width="224" alt="Screenshot 2024-04-07 at 21 15 20" src="https://github.com/Liamvanbart1/team1/assets/120381973/b70fdc93-abf7-4a8b-8bfb-f025f3b68f60">
 <img width="224" alt="Screenshot 2024-04-07 at 21 16 07" src="https://github.com/Liamvanbart1/team1/assets/120381973/361d974b-9f75-4c6f-865a-21d479659672">
-
-<img width="578" alt="Screenshot 2024-04-07 at 21 15 42" src="https://github.com/Liamvanbart1/team1/assets/120381973/294eba29-6574-4002-8c08-bb7c77f47f26">
+<img width="400" alt="Screenshot 2024-04-07 at 21 15 42" src="https://github.com/Liamvanbart1/team1/assets/120381973/294eba29-6574-4002-8c08-bb7c77f47f26">
 
 
 
