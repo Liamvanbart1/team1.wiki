@@ -1,6 +1,11 @@
 <h2>Week 3:</h2>
 Deze week heb ik veel tijd besteed aan het bedenken van een algemene stijl en gevoel van onze website. Aangezien Ruben, de andere Front-ender, er nog niet is, heb ik daar nog een beetje moeite mee gehad. Ik heb ook nagedacht over de naam van onze website, en met wat overleg van het team zijn we het eens geworden over Pantheon. Ik heb voor Pantheon gekozen, omdat het pantheon eigenlijk ook een groot kunstwerk is. Ook heb ik gekeken naar waard de navigatie het logischt was door hem boven aan de pagina, onder aan de pagina en in een dropdown te zetten. Ik heb dit aan de rest van het en team laten zien, waarna wij hebben besloten dat de navigatie het logischt was om aan de onderkant van de pagina te zetten.<br><br>
 Ook kwam er bij het idee generatie als uit dat we meer wilde dan alleen een like en dislike knop, dus ben heb ik gekozen voor 5 knoppen voor ons beoordelingssysteem, namelijk een super-like, like, dislike, super-dislike en een skip knop. Ik heb ook een kleurenpallet gevonden op het internet met wat bruin/beige tinten, wat we deed denken aan het type stenen bij het pantheon.
+![iPhone 13 P
+![iPhone 13 Pro, 12 Pro – 4](https://github.com/Liamvanbart1/team1/assets/120381973/6310bbf2-9dc5-4497-a3f4-82bb6cfde5c4)
+ro, 12 Pro – 1](https://github.com/Liamvanbart1/team1/assets/120381973/c651d0b3-6fd7-4407-aa86-f228c51519b1)
+![iPhone 13 Pro, 12 Pro – 5](https://github.com/Liamvanbart1/team1/assets/120381973/ebff026b-5453-4daa-b449-1b2b47b8eae8)
+
 <br><br><br>
 
 <h2>Week 4:</h2>
