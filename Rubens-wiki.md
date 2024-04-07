@@ -6,7 +6,11 @@ Ik werk momenteel samen met Sem aan het maken van de schermen in Adobe XD. Sem w
 
 ![schermen xd](https://github.com/Liamvanbart1/team1/assets/120382078/58d0178e-9b50-48dc-a3d0-f5ada0dc4d8e)
 
+img{
+height:30px;
+width: auto; 
 ![image-2](https://github.com/Liamvanbart1/team1/assets/120382078/b590b4f0-09a3-4a17-bbfd-c3acfc4de47b)
+}
 
 We hebben ook aan het logo gewerkt, we hebben er voor gekozen om en pantheon icoon te gebruiken met daaronder de tekst "pantheon" in een Grieks font. Ook hebben we bepaald welke schermen er nodig waren met welke content daarin en deze vervolgens uitgewerkt in XD. 
 
