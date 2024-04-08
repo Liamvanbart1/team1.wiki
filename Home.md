@@ -37,14 +37,17 @@ Wireframes:
 
 Taakverdeling:
 Sybren: inlog systeem
+
 Dylan: Sorteer en filter systeem
+
 Liam: Het koppelen van de opgeslagen data met een profiel
-Sem: De vormgeving
+
+Sem + Ruben: De vormgeving
 
 De afspraken die we hebben gemaakt over onze javascript, html en css.
 - We hebben besloten om direct samen te gaan werken in een vast bestand.
 - We maken Sybren en Liam verantwoordelijk voor het pullen en mergen van code.
-- 
+
 
 
 Style Guide:<br>
